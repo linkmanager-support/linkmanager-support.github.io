@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PicMint — All-in-One Photo Toolbox for iPhone</title>
+  <link rel="icon" href="/picmint/icon.jpg">
+  <link rel="apple-touch-icon" href="/picmint/icon.jpg">
+  <meta name="description" content="PicMint is a privacy-first, all-in-one photo editor, background remover, image compressor, format converter (JPG/PNG/HEIC/WebP), collage maker, and batch processor for iPhone.">
+  <style>
+    :root { --bg: #faf9ff; --card: #ffffff; --ink: #111123; --muted: #50516a; --accent: #6c32f7; --accent-soft: #ede8ff; --border: #e2dff6; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #191522; --card: #241d2e; --ink: #fff4fa; --muted: #cab8ce; --accent: #bd9dff; --accent-soft: #3e285f; --border: #46354d; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 12px rgba(108, 50, 247, 0.25); }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .hero { background: linear-gradient(135deg, #9548ff, #4923f7); color: #fff; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; }
+    .hero p { margin: 0 0 16px; opacity: 0.92; font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(255,255,255,0.18); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .feat span { font-size: 13px; color: var(--muted); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/picmint/">
+        <img src="/picmint/icon.jpg" alt="PicMint">
+        <h1>PicMint</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <div data-lang="en">
+      <section class="hero">
+        <h2>All-in-One Photo Toolbox for iPhone</h2>
+        <p>Edit, remove backgrounds, compress, convert formats, create collages, and batch-process photos — 100% on-device with no ads, no subscriptions, and zero watermarks.</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">100% On-Device</span>
+          <span class="pill">JPG · PNG · HEIC · WebP</span>
+          <span class="pill">18 Tools Included</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>Photo Editor</strong><span>Adjustments, 8 filters, crop, rotate, flip, text &amp; stickers with undo/redo.</span></div>
+          <div class="feat"><strong>Smart Cutout</strong><span>On-device Apple Vision subject separation to transparent PNG or custom backdrops.</span></div>
+          <div class="feat"><strong>Image Compress</strong><span>Quality presets or exact target KB compression at full resolution.</span></div>
+          <div class="feat"><strong>Format Convert</strong><span>Convert between JPG, PNG, HEIC, and WebP with optional resizing.</span></div>
+          <div class="feat"><strong>Collage &amp; Stitch</strong><span>2–9 photo templates plus seamless vertical and horizontal long stitching.</span></div>
+          <div class="feat"><strong>Batch &amp; Privacy</strong><span>Batch compress/convert/resize/watermark, strip EXIF, mosaic/blur, and ID photos.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Support &amp; FAQ</h3>
+        <ul>
+          <li><strong>Where are my photos processed?</strong> All editing runs locally on your iPhone. Nothing is uploaded to external servers.</li>
+          <li><strong>How do I save WebP files?</strong> Use "Save to Works" or "Share or Save to Files" in the export sheet (iOS Photos may not accept direct WebP imports).</li>
+          <li><strong>Privacy Policy:</strong> <a href="/picmint/privacy/">Read PicMint Privacy Policy</a></li>
+          <li><strong>Contact Support:</strong> <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>iPhone 全能图片工具箱</h2>
+        <p>集图片编辑、一键抠图、精准压缩、JPG/PNG/HEIC/WebP 格式转换、拼图与批量处理于一体。100% 本机离线处理，无广告、无订阅、导出无品牌水印。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">100% 本机离线处理</span>
+          <span class="pill">JPG · PNG · HEIC · WebP</span>
+          <span class="pill">内置 18 项工具</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>图片编辑工作台</strong><span>调色、8 款滤镜、裁剪、旋转翻转、文字标注与贴纸，支持多步撤销重做。</span></div>
+          <div class="feat"><strong>智能抠图与换背景</strong><span>系统 Vision 本机分离前景主体，支持透明 PNG 及纯色/渐变/模糊/自定义背景。</span></div>
+          <div class="feat"><strong>图片压缩</strong><span>轻度/标准/强力档位或目标 KB 精准压缩，完整保留原图像素尺寸。</span></div>
+          <div class="feat"><strong>格式转换</strong><span>JPG、PNG、HEIC、WebP 自由互转，支持自定义画质与等比缩放。</span></div>
+          <div class="feat"><strong>拼图与长图拼接</strong><span>2–9 张多模板拼图，以及横向/纵向无缝长图拼接。</span></div>
+          <div class="feat"><strong>批量与隐私工具</strong><span>批量压缩/转换/缩放/水印、EXIF 清除、马赛克打码、无损放大与证件照排版。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>技术支持与常见问题</h3>
+        <ul>
+          <li><strong>照片会上传到服务器吗？</strong> 不会。所有图像处理均在您的 iPhone 本地完成，无需登录或联网。</li>
+          <li><strong>WebP 图片如何保存？</strong> 可在导出弹窗选择「存入作品」或「分享或存储到文件」。</li>
+          <li><strong>隐私政策：</strong> <a href="/picmint/privacy/">查看 PicMint 隐私政策</a></li>
+          <li><strong>联系支持：</strong> <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>iPhone 全能圖片工具箱</h2>
+        <p>集圖片編輯、一鍵去背、精準壓縮、JPG/PNG/HEIC/WebP 格式轉換、拼圖與批次處理於一身。100% 本機離線處理，無廣告、無訂閱、匯出無浮水印。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">100% 本機處理</span>
+          <span class="pill">JPG · PNG · HEIC · WebP</span>
+          <span class="pill">18 項工具</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>主要功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>圖片編輯工作台</strong><span>調色、濾鏡、裁剪、旋轉翻轉、文字與貼紙，支援多步還原重做。</span></div>
+          <div class="feat"><strong>智慧去背與換背景</strong><span>透過 Apple Vision 本機分離主體，匯出透明 PNG 或自訂背景。</span></div>
+          <div class="feat"><strong>圖片壓縮</strong><span>三檔壓縮或指定目標 KB，完整保留原圖解析度。</span></div>
+          <div class="feat"><strong>格式轉換</strong><span>JPG、PNG、HEIC、WebP 自由互轉，支援縮放與畫質調整。</span></div>
+          <div class="feat"><strong>拼圖與長圖拼接</strong><span>2–9 張範本拼圖與橫向/縱向長圖連結。</span></div>
+          <div class="feat"><strong>批次與隱私工具</strong><span>批次處理、EXIF 清除、馬賽克遮擋、無損放大與證件照排版。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>支援與常見問題</h3>
+        <ul>
+          <li><strong>隱私權政策：</strong> <a href="/picmint/privacy/">查看 PicMint 隱私權政策</a></li>
+          <li><strong>聯絡支援：</strong> <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>iPhone オールインワン画像ツール箱</h2>
+        <p>写真編集、ワンタップ背景透過、容量圧縮、JPG/PNG/HEIC/WebP 変換、コラージュ、一括処理まで。すべて端末内で完結、広告・サブスク・透かしなし。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">完全端末内処理</span>
+          <span class="pill">JPG · PNG · HEIC · WebP</span>
+          <span class="pill">18機能搭載</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>主な機能</h3>
+        <div class="grid">
+          <div class="feat"><strong>写真編集スタジオ</strong><span>色調補正・フィルター・切り抜き・回転・文字・スタンプ（取り消し／やり直し対応）。</span></div>
+          <div class="feat"><strong>スマート背景透過</strong><span>Apple Vision で端末内切り抜き。透過 PNG や単色・グラデ・ぼかし背景に対応。</span></div>
+          <div class="feat"><strong>画像圧縮</strong><span>3段階の圧縮レベルや目標 KB 指定で解像度を維持したまま軽量化。</span></div>
+          <div class="feat"><strong>形式変換</strong><span>JPG・PNG・HEIC・WebP の相互変換とリサイズに対応。</span></div>
+          <div class="feat"><strong>コラージュ＆連結</strong><span>2〜9枚のテンプレート合成や縦横シームレス連結。</span></div>
+          <div class="feat"><strong>一括＆プライバシー</strong><span>複数枚の一括処理、EXIF 削除、モザイク、高画質拡大、証明写真作成。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>サポート</h3>
+        <ul>
+          <li><strong>プライバシーポリシー：</strong> <a href="/picmint/privacy/">PicMint プライバシーポリシーを読む</a></li>
+          <li><strong>お問い合わせ：</strong> <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>iPhone 올인원 이미지 툴박스</h2>
+        <p>사진 편집, 원터치 배경 제거, 이미지 압축, JPG/PNG/HEIC/WebP 포맷 변환, 콜라주, 일괄 처리까지. 광고·구독·워터마크 없이 100% 기기 내에서 처리합니다.</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">100% 기기 내 처리</span>
+          <span class="pill">JPG · PNG · HEIC · WebP</span>
+          <span class="pill">18가지 도구</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>주요 기능</h3>
+        <div class="grid">
+          <div class="feat"><strong>사진 편집 스튜디오</strong><span>보정, 필터, 자르기, 회전·반전, 텍스트·스티커 및 실행 취소/다시 실행.</span></div>
+          <div class="feat"><strong>스마트 배경 제거</strong><span>Apple Vision으로 기기 내 피사체 분리 및 투명 PNG / 배경 교체.</span></div>
+          <div class="feat"><strong>이미지 압축</strong><span>원본 해상도를 유지하며 강도별 또는 목표 KB 압축 지원.</span></div>
+          <div class="feat"><strong>포맷 변환</strong><span>JPG, PNG, HEIC, WebP 상호 변환 및 크기 조절.</span></div>
+          <div class="feat"><strong>콜라주 및 이어붙이기</strong><span>2~9장 템플릿 콜라주와 세로/가로 길게 이어붙이기.</span></div>
+          <div class="feat"><strong>일괄 및 개인정보 보호</strong><span>일괄 처리, EXIF 제거, 모자이크, 고화질 확대 및 증명사진 배치.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>지원 및 문의</h3>
+        <ul>
+          <li><strong>개인정보 처리방침:</strong> <a href="/picmint/privacy/">PicMint 개인정보 처리방침 보기</a></li>
+          <li><strong>고객 지원:</strong> <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      © 2026 PicMint · <a href="/picmint/privacy/">Privacy Policy</a> · <a href="/">LinkManager Support</a>
+    </footer>
+  </div>
+  <script>
+    function setLang(code) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === code));
+      document.querySelectorAll('#langBar button').forEach(btn => btn.classList.toggle('active', btn.dataset.set === code));
+      document.documentElement.lang = code;
+    }
+    document.querySelectorAll('#langBar button').forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-tw') || nav.startsWith('zh-hk') || nav.startsWith('zh-hant') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
