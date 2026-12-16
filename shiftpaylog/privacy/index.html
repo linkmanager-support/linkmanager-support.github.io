@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShiftPay Log — Privacy Policy</title>
+  <link rel="icon" href="/shiftpaylog/icon.jpg">
+  <link rel="apple-touch-icon" href="/shiftpaylog/icon.jpg">
+  <style>
+    :root { --bg: #fff9f5; --card: #ffffff; --ink: #2b2220; --muted: #766863; --accent: #f05a4f; --border: #f3e4dc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #141a29; --card: #1d2437; --ink: #f2f5fa; --muted: #9ba6bd; --accent: #ff846b; --border: #2b344d; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; margin-bottom: 18px; }
+    h2 { font-size: 17px; margin: 20px 0 6px; }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 20px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/shiftpaylog/">
+        <img src="/shiftpaylog/icon.jpg" alt="ShiftPay Log">
+        <h1 id="brandTitle">ShiftPay Log</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <div class="card" data-lang="en">
+      <div class="meta">Privacy Policy · Effective Date: December 16, 2026 · Operator: Jiqiang Xiang</div>
+      <h2>1. Data Collection</h2>
+      <p>ShiftPay Log (<code>com.jasonxiang.shiftpaylog</code>) does not collect, sell, rent, or share any personal data. No account registration is required, and the app contains zero advertisements, analytics SDKs, or third-party tracking libraries.</p>
+      <h2>2. Local Storage &amp; Private iCloud Sync</h2>
+      <p>All shift schedules, work hours, daily pay records, expenses, notes, and settings are stored locally on your device via Apple SwiftData. When you enable iCloud Sync, records sync exclusively through your personal Apple iCloud (CloudKit) private database and iCloud Key-Value Store, governed by Apple's iCloud privacy policies. The operator has zero access to your data.</p>
+      <h2>3. Backups &amp; Exports</h2>
+      <p>JSON backups and Excel CSV reports are generated strictly on your device and shared only to destinations you explicitly select in the iOS Share Sheet.</p>
+      <h2>4. Data Deletion</h2>
+      <p>You may delete individual entries anytime or clear all local records under <em>Me → Clear All Data</em>. Uninstalling the app removes all local data from your device.</p>
+      <h2>5. Operator &amp; Contact</h2>
+      <p>Operator: Jiqiang Xiang · Changchun, Jilin 130012, China. For privacy questions, email <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> or visit <a href="/shiftpaylog/">ShiftPay Log Support &amp; Operator Info</a>.</p>
+    </div>
+
+    <div class="card" data-lang="zh-Hans">
+      <div class="meta">隐私政策 · 生效日期：2026 年 12 月 16 日 · 运营主体：项继强 (Jiqiang Xiang)</div>
+      <h2>一、信息收集声明</h2>
+      <p>排班日薪（ShiftPay Log，<code>com.jasonxiang.shiftpaylog</code>）不会收集、出售、出租或共享任何个人数据。应用无需注册登录，未集成任何广告、统计分析或第三方追踪 SDK。</p>
+      <h2>二、本地存储与个人 iCloud 同步</h2>
+      <p>您的所有排班、工时、加班、日收入、费用支出与备注均通过系统 SwiftData 保存在本机。当您开启「iCloud 同步」后，数据仅在您本人的私人 Apple iCloud (CloudKit) 空间内自动同步，运营方无法读取或访问您的任何云端数据。</p>
+      <h2>三、备份与导出</h2>
+      <p>JSON 备份文件与 Excel CSV 报表完全在本机生成，仅通过您主动选择的系统分享渠道发送或保存。</p>
+      <h2>四、数据删除</h2>
+      <p>您可以随时删除单条记录，或在「我的 → 清空全部数据」中一键清除本机全部记录；卸载应用将移除本机全部应用数据。</p>
+      <h2>五、运营主体与联系方式</h2>
+      <p>运营主体：项继强（个人独立开发者，中国吉林省长春市高新区佳园路101号15栋）。如有任何隐私问题，请联系 <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> 或访问 <a href="/shiftpaylog/">排班日薪支持与经营信息页</a>。</p>
+    </div>
+
+    <div class="card" data-lang="zh-Hant">
+      <div class="meta">隱私權政策 · 生效日期：2026 年 12 月 16 日 · 營運者：Jiqiang Xiang</div>
+      <h2>資料蒐集聲明</h2>
+      <p>排班日薪（ShiftPay Log）不蒐集、不販售亦不分享任何個人資料。無須註冊帳號，完全不含廣告或第三方追蹤分析工具。</p>
+      <h2>本機儲存與個人 iCloud 同步</h2>
+      <p>所有排班、工時、日收入、費用與備註皆儲存在您的本機裝置中。啟用 iCloud 同步後，資料僅透過您的個人專屬 Apple iCloud (CloudKit) 空間同步，開發者無法存取您的任何資料。</p>
+      <h2>備份、匯出與刪除</h2>
+      <p>JSON 備份與 Excel 報表均於本機產生。您可隨時刪除單筆紀錄，或至「我的 → 清空全部資料」一鍵清除。</p>
+      <h2>營運與聯絡資訊</h2>
+      <p>營運者：Jiqiang Xiang · 聯絡信箱：<a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/shiftpaylog/">排班日薪支援與營運資訊頁</a>。</p>
+    </div>
+
+    <div class="card" data-lang="ja">
+      <div class="meta">プライバシーポリシー · 発効日：2026年12月16日 · 運営者：Jiqiang Xiang</div>
+      <h2>個人情報の収集について</h2>
+      <p>シフト日給（ShiftPay Log）はユーザーの個人情報を収集・販売・共有しません。アカウント登録不要、広告・サードパーティ追跡ツール一切なし。</p>
+      <h2>端末内保存とiCloud同期</h2>
+      <p>シフト、勤務時間、日給、経費、メモは端末内に保存されます。iCloud同期を有効にするとお客様専用のApple iCloud（CloudKit）にのみ同期され、運営者はアクセスできません。</p>
+      <h2>データの削除</h2>
+      <p>アプリ内「マイページ → すべてのデータを削除」からいつでも全データを削除できます。</p>
+      <h2>運営者・お問い合わせ</h2>
+      <p>運営責任者：Jiqiang Xiang · メール：<a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/shiftpaylog/">シフト日給 サポート・運営情報</a></p>
+    </div>
+
+    <div class="card" data-lang="ko">
+      <div class="meta">개인정보 처리방침 · 시행일: 2026년 12월 16일 · 운영자: Jiqiang Xiang</div>
+      <h2>개인정보 수집 여부</h2>
+      <p>근무페이(ShiftPay Log)는 어떠한 개인정보도 수집, 판매 또는 공유하지 않습니다. 회원가입이 필요 없으며 광고나 제3자 추적 SDK가 전혀 포함되어 있지 않습니다.</p>
+      <h2>로컬 저장 및 개인 iCloud 동기화</h2>
+      <p>모든 근무표, 근무시간, 일급, 경비 및 메모는 기기 내부에 저장되며 iCloud 동기화 시 사용자 본인의 개인 Apple iCloud(CloudKit)에만 동기화됩니다.</p>
+      <h2>데이터 삭제</h2>
+      <p>언제든지 개별 기록을 삭제하거나 「마이 → 모든 데이터 삭제」에서 전체 기록을 삭제할 수 있습니다.</p>
+      <h2>운영자 및 문의처</h2>
+      <p>운영자: Jiqiang Xiang · 이메일: <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/shiftpaylog/">근무페이 지원 및 운영자 안내</a></p>
+    </div>
+
+    <footer>© 2026 ShiftPay Log (Jiqiang Xiang) · <a href="/shiftpaylog/">Support &amp; Business Info</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "ShiftPay Log", "zh-Hans": "排班日薪", "zh-Hant": "排班日薪", ja: "シフト日給", ko: "근무페이" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "ShiftPay Log";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShiftPay Log — Work Hours, Shift Calendar &amp; Daily Pay</title>
+  <link rel="icon" href="/shiftpaylog/icon.jpg">
+  <link rel="apple-touch-icon" href="/shiftpaylog/icon.jpg">
+  <meta name="description" content="ShiftPay Log (排班日薪 / シフト日給 / 근무페이) is a private, ad-free shift calendar, work hours & overtime tracker, direct daily pay log, and expense ledger for iPhone with iCloud sync.">
+  <style>
+    :root { --bg: #fff9f5; --card: #ffffff; --ink: #2b2220; --muted: #766863; --accent: #f05a4f; --accent-soft: #ffebe6; --border: #f3e4dc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #141a29; --card: #1d2437; --ink: #f2f5fa; --muted: #9ba6bd; --accent: #ff846b; --accent-soft: #3a252b; --border: #2b344d; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 12px rgba(240, 90, 79, 0.25); }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .hero { background: linear-gradient(135deg, #ff866b, #ee554c); color: #fff; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; }
+    .hero p { margin: 0 0 16px; opacity: 0.94; font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; }
+    .feat span { font-size: 13px; color: var(--muted); }
+    .kv { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .kv tr { border-bottom: 1px solid var(--border); }
+    .kv tr:last-child { border-bottom: none; }
+    .kv th { text-align: left; padding: 9px 12px 9px 0; color: var(--ink); font-weight: 600; width: 34%; vertical-align: top; }
+    .kv td { padding: 9px 0; color: var(--muted); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/shiftpaylog/">
+        <img src="/shiftpaylog/icon.jpg" alt="ShiftPay Log">
+        <h1 id="brandTitle">ShiftPay Log</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <h2>ShiftPay Log — Work &amp; Daily Pay Tracker</h2>
+        <p>Track Day/Night shifts, flexible custom rotations, work hours, overtime, direct daily income, and work expenses — privately synced via your personal iCloud with zero ads.</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">Private iCloud Sync</span>
+          <span class="pill">Direct Daily Pay</span>
+          <span class="pill">Excel Export</span>
+          <span class="pill">3 Themes</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>Flexible Shift Calendar</strong><span>Starts with Day, Night, and Rest shifts — freely rename, edit, add, or delete any shift and auto-fill monthly rotations.</span></div>
+          <div class="feat"><strong>Direct Daily Income</strong><span>Log a day's exact earnings in seconds for daily-pay, piecework, gigs, or bonuses without setting up hourly rates.</span></div>
+          <div class="feat"><strong>Smart Pay &amp; Overtime</strong><span>Supports Daily, Hourly, and Monthly + Overtime pay modes with custom multipliers and shift allowances.</span></div>
+          <div class="feat"><strong>Visual Statistics</strong><span>Monthly, 3-month, and yearly income estimates, shift distribution, and interactive weekly/monthly hour charts.</span></div>
+          <div class="feat"><strong>Expense Ledger</strong><span>Track meals, transit, lodging, and work supplies with monthly summaries.</span></div>
+          <div class="feat"><strong>iCloud &amp; Excel Export</strong><span>Private iCloud sync across your Apple devices, JSON backup/restore, and Excel-ready CSV export.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Operator &amp; Business Information</h3>
+        <table class="kv">
+          <tr><th>App Name</th><td>ShiftPay Log: Work &amp; Daily Pay</td></tr>
+          <tr><th>Bundle Identifier</th><td><code>com.jasonxiang.shiftpaylog</code></td></tr>
+          <tr><th>Developer / Operator</th><td>Jiqiang Xiang (Independent iOS Developer)</td></tr>
+          <tr><th>Operating Address</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Business &amp; Pricing Model</th><td>Free personal utility on the Apple App Store. No advertisements, no third-party tracking, and no data brokerage.</td></tr>
+          <tr><th>Support Response</th><td>Email inquiries answered within 48 business hours.</td></tr>
+          <tr><th>Privacy Policy</th><td><a href="/shiftpaylog/privacy/">Read Full Privacy Policy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>排班日薪 — 倒班工时加班与日收入记账</h2>
+        <p>默认白班、夜班、休息三类班次且全部支持自由编辑与删除，支持自动算薪及一键直接输入单日收入、费用记账；私人 iCloud 同步，无广告、零追踪。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">私人 iCloud 同步</span>
+          <span class="pill">一键直录日收入</span>
+          <span class="pill">导出 Excel 报表</span>
+          <span class="pill">3 套护眼主题</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>灵活倒班排班</strong><span>默认白班、夜班、休息，所有班次均可自由改名、修改时间与津贴、新增或删除，支持一键自动排满整月。</span></div>
+          <div class="feat"><strong>极速直录「一天收入」</strong><span>专为日结、计件、兼职与提成打造，无需换算时薪，直接输入当日收入即可完成记账。</span></div>
+          <div class="feat"><strong>精准薪资与加班统计</strong><span>支持日薪、时薪、固定月薪 + 加班倍率及班次津贴，自动生成月度/季度/年度趋势图表。</span></div>
+          <div class="feat"><strong>工作费用与 iCloud 同步</strong><span>分类记录餐饮、交通、住宿等支出，私人 iCloud 多端同步，支持 JSON 备份与 Excel 导出。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>经营主体与开发者信息</h3>
+        <table class="kv">
+          <tr><th>应用名称</th><td>排班日薪 - 倒班工时加班记账（ShiftPay Log）</td></tr>
+          <tr><th>应用套装 ID</th><td><code>com.jasonxiang.shiftpaylog</code></td></tr>
+          <tr><th>开发与运营主体</th><td>项继强（Jiqiang Xiang · 个人独立开发者）</td></tr>
+          <tr><th>联系地址</th><td>中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋（邮编 130012）</td></tr>
+          <tr><th>技术支持邮箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>服务与收费说明</th><td>通过 Apple App Store 向个人用户提供服务；当前版本完全免费、无广告、无第三方追踪。</td></tr>
+          <tr><th>客服响应时效</th><td>邮件反馈将在 48 小时内回复处理。</td></tr>
+          <tr><th>隐私政策</th><td><a href="/shiftpaylog/privacy/">查看完整隐私政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>排班日薪 — 輪班工時加班與日收入記帳</h2>
+        <p>預設白班、夜班、休息且全部可自由編輯與刪除，支援自動算薪與一鍵直接輸入單日收入、工作費用；個人 iCloud 同步，無廣告零追蹤。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">私人 iCloud 同步</span>
+          <span class="pill">直錄單日收入</span>
+          <span class="pill">匯出 Excel 報表</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>營運主體與開發者資訊</h3>
+        <table class="kv">
+          <tr><th>應用名稱</th><td>排班日薪 - 輪班工時加班記帳（ShiftPay Log）</td></tr>
+          <tr><th>套裝 ID</th><td><code>com.jasonxiang.shiftpaylog</code></td></tr>
+          <tr><th>開發與營運者</th><td>Jiqiang Xiang（獨立開發者）</td></tr>
+          <tr><th>聯絡地址</th><td>中國吉林省長春市高新區佳園路101號15棟（130012）</td></tr>
+          <tr><th>支援信箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>服務與收費</th><td>透過 Apple App Store 發行之個人工具，目前完全免費、無廣告、無第三方追蹤。</td></tr>
+          <tr><th>隱私權政策</th><td><a href="/shiftpaylog/privacy/">閱讀完整隱私權政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>シフト日給 — 勤務時間・残業とシフト管理</h2>
+        <p>日勤・夜勤・休みを自由に編集・削除できるシフトカレンダー。時給計算はもちろん、1日の日給をそのまま直接入力OK。iCloud同期・Excel出力・広告なし。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">iCloud同期</span>
+          <span class="pill">日給直接入力</span>
+          <span class="pill">Excel出力</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>運営者情報（特定商取引法に基づく表記準拠）</h3>
+        <table class="kv">
+          <tr><th>アプリ名</th><td>シフト日給 - 勤務時間・残業とシフト管理（ShiftPay Log）</td></tr>
+          <tr><th>バンドルID</th><td><code>com.jasonxiang.shiftpaylog</code></td></tr>
+          <tr><th>運営責任者</th><td>Jiqiang Xiang（個人開発者）</td></tr>
+          <tr><th>所在地</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>お問い合わせ</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48時間以内に返信）</td></tr>
+          <tr><th>利用料金・提供形態</th><td>App Store にて無料提供（広告なし・アプリ内課金なし）</td></tr>
+          <tr><th>プライバシーポリシー</th><td><a href="/shiftpaylog/privacy/">プライバシーポリシーを読む</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>근무페이 — 교대근무·근무시간·일급 기록</h2>
+        <p>주간·야간·휴무 근무를 자유롭게 수정·삭제하고, 시급 계산은 물론 하루 수입을 바로 입력해 기록하세요. 개인 iCloud 동기화·엑셀 내보내기·광고 없음.</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">iCloud 동기화</span>
+          <span class="pill">일급 바로 입력</span>
+          <span class="pill">엑셀 내보내기</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>운영자 및 사업자 안내</h3>
+        <table class="kv">
+          <tr><th>앱 이름</th><td>근무페이 - 교대근무·근무시간·일급 (ShiftPay Log)</td></tr>
+          <tr><th>번들 ID</th><td><code>com.jasonxiang.shiftpaylog</code></td></tr>
+          <tr><th>개발 및 운영자</th><td>Jiqiang Xiang (개인 개발자)</td></tr>
+          <tr><th>소재지</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>고객 지원 이메일</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> (48시간 내 회신)</td></tr>
+          <tr><th>요금 및 운영 정책</th><td>Apple App Store 무료 제공 유틸리티 (광고 없음 · 제3자 추적 없음)</td></tr>
+          <tr><th>개인정보 처리방침</th><td><a href="/shiftpaylog/privacy/">개인정보 처리방침 보기</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <footer>© 2026 ShiftPay Log (Jiqiang Xiang) · <a href="/shiftpaylog/privacy/">Privacy Policy</a> · <a href="/">All Apps</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "ShiftPay Log", "zh-Hans": "排班日薪", "zh-Hant": "排班日薪", ja: "シフト日給", ko: "근무페이" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "ShiftPay Log";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
