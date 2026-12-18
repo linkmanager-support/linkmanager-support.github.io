@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Sprout Diary — Child Growth Journal, Milestones &amp; Health Notes</title>
+  <link rel="icon" href="/littlesproutdiary/icon.jpg">
+  <link rel="apple-touch-icon" href="/littlesproutdiary/icon.jpg">
+  <meta name="description" content="Little Sprout Diary (小芽成长 / 小芽成長 / ふたば日記 / 새싹일기) is a private, local-first child growth journal for parents: everyday photo stories, height & weight curves, doctor visit notes, 3 storybook themes, and manual AES-256 encrypted .sprout backup.">
+  <style>
+    :root { --bg: #fdf5e8; --card: #fffdf9; --ink: #283812; --muted: #6b5f4b; --accent: #52792a; --accent-soft: #e7ebca; --border: #ebe1cf; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #161c12; --card: #1f2819; --ink: #eef4e5; --muted: #a6b497; --accent: #82b54b; --accent-soft: #2c3a21; --border: #313e28; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 12px rgba(82, 121, 42, 0.24); }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .hero { background: linear-gradient(135deg, #648931, #426d23); color: #fff; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; }
+    .hero p { margin: 0 0 16px; color: rgba(255,255,255,0.94); font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+    .feat span { font-size: 13px; color: var(--muted); }
+    .kv { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .kv tr { border-bottom: 1px solid var(--border); }
+    .kv tr:last-child { border-bottom: none; }
+    .kv th { text-align: left; padding: 9px 12px 9px 0; color: var(--ink); font-weight: 600; width: 34%; vertical-align: top; }
+    .kv td { padding: 9px 0; color: var(--muted); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/littlesproutdiary/">
+        <img src="/littlesproutdiary/icon.jpg" alt="Little Sprout Diary">
+        <h1 id="brandTitle">Little Sprout Diary</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <h2>Little Sprout Diary — Private Child Growth Journal</h2>
+        <p>Turn everyday "firsts" into a treasured storybook. Record photo moments, height &amp; weight growth curves, and personal doctor visit notes for each child — 100% local-first, ad-free, and built for parents.</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">Local-First Privacy</span>
+          <span class="pill">Growth Curves</span>
+          <span class="pill">3 Storybook Themes</span>
+          <span class="pill">AES-256 .sprout Backup</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>Everyday Moments &amp; Photos</strong><span>Capture milestones and daily stories with up to 6 photos per entry. EXIF and GPS metadata are automatically stripped on import.</span></div>
+          <div class="feat"><strong>Height &amp; Weight Growth Curves</strong><span>Log measurements in cm and kg and explore interactive Swift Charts trends over time with a tap.</span></div>
+          <div class="feat"><strong>Personal Health &amp; Visit Log</strong><span>Keep hospital visits, doctor instructions, prescriptions, document photos, and upcoming follow-up dates strictly on-device.</span></div>
+          <div class="feat"><strong>Multi-Child Profiles</strong><span>Maintain separate journals, birthdays, avatars, and timelines for every child in your family with one-tap switching.</span></div>
+          <div class="feat"><strong>3 Hand-Crafted Themes</strong><span>Switch anytime between Forest Storybook, Peach Clay, and Clear Sky visual styles.</span></div>
+          <div class="feat"><strong>Encrypted Manual Backup</strong><span>Optionally export selected everyday stories into a password-encrypted .sprout file via Files or iCloud Drive — health records stay on-device.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>FAQ &amp; Support</h3>
+        <ul>
+          <li><strong>Is this app for parents or children?</strong> Little Sprout Diary is designed exclusively for parents and caregivers to organize their family's growth memories and personal notes.</li>
+          <li><strong>Where is my data stored?</strong> All profiles, photos, measurements, and visit records are stored locally on your iPhone with iOS Complete File Protection and excluded from automatic device backups.</li>
+          <li><strong>How does .sprout backup work?</strong> Under <em>Settings → iCloud Drive &amp; Restore</em>, you choose which everyday moments to include, set a password (at least 8 characters), and save an AES-256-GCM encrypted <code>.sprout</code> archive via the Files picker. Birthdays, avatars, measurements, and medical visits are never included in backups.</li>
+          <li><strong>Medical disclaimer:</strong> The Health tab is solely a personal notebook for parents and does not provide medical advice, diagnosis, or treatment.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>Operator &amp; Business Information</h3>
+        <table class="kv">
+          <tr><th>App Name</th><td>Little Sprout Diary: Baby Log</td></tr>
+          <tr><th>Bundle Identifier</th><td><code>com.jasonxiang.littlesproutdiary</code></td></tr>
+          <tr><th>Developer / Operator</th><td>Jiqiang Xiang (Independent iOS Developer)</td></tr>
+          <tr><th>Operating Address</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Business &amp; Pricing Model</th><td>Free personal parenting journal on the Apple App Store. No advertisements, no subscriptions, no third-party tracking, and no data brokerage.</td></tr>
+          <tr><th>Support Response</th><td>Email inquiries answered within 48 business hours.</td></tr>
+          <tr><th>Privacy Policy</th><td><a href="/littlesproutdiary/privacy/">Read Full Privacy Policy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>小芽成长 — 把小小的第一次，慢慢写成书</h2>
+        <p>面向家长的私密本地成长手账：记录日常图文时光、身高体重实测曲线与个人就诊笔记，内置森林绘本、蜜桃黏土、晴空手账三套主题，无需注册、零广告、默认仅存本机。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">本地隐私保护</span>
+          <span class="pill">身高体重曲线</span>
+          <span class="pill">3 套绘本主题</span>
+          <span class="pill">加密时光备份</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>日常时光与相册记录</strong><span>每条记录最多支持 6 张照片，导入时自动去除 EXIF 与 GPS 定位等原始元数据，安心珍藏成长瞬间。</span></div>
+          <div class="feat"><strong>身高体重成长曲线</strong><span>记录厘米与千克实测数据，交互式曲线直观呈现每次长高与增重的变化轨迹。</span></div>
+          <div class="feat"><strong>个人就诊与复诊记录</strong><span>集中整理医院科室、诊断结果、医嘱用药、检查单据照片及下次复诊日期，仅保存在本机。</span></div>
+          <div class="feat"><strong>多孩档案自由切换</strong><span>支持为多位宝宝分别建立独立档案与头像，时光、成长数据与健康记录互不混淆。</span></div>
+          <div class="feat"><strong>三套温暖视觉主题</strong><span>森林绘本、蜜桃黏土、晴空手账随时切换，亦内置「体验示例」模式方便上手预览。</span></div>
+          <div class="feat"><strong>自主加密 .sprout 备份</strong><span>手动勾选不含健康信息的日常时光，以 PBKDF2 + AES-256-GCM 加密导出至系统「文件」或 iCloud 云盘。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>常见问题与使用说明</h3>
+        <ul>
+          <li><strong>应用数据保存在哪里？</strong> 所有档案、照片、身高体重与就诊记录均保存在本机受 iOS 完整文件保护（FileProtectionComplete）的私有目录中，且默认不纳入系统自动备份。</li>
+          <li><strong>手动加密备份包含哪些内容？</strong> 仅包含您主动勾选的「日常时光」、对应昵称与照片；生日、头像、身高体重及全部就诊记录按数据结构严格隔离，仅留本机，不会写入任何备份文件。</li>
+          <li><strong>忘记备份密码怎么办？</strong> 应用不会保存您的备份密码，也不设云端服务器，遗忘密码将无法解密旧备份文件，请妥善保管。</li>
+          <li><strong>健康记录声明：</strong> 「健康」页面仅供家长个人记录使用，不提供任何医疗建议、诊断或治疗方案。</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>经营主体与开发者信息</h3>
+        <table class="kv">
+          <tr><th>应用名称</th><td>小芽成长 - 宝宝成长记录与健康手账（Little Sprout Diary）</td></tr>
+          <tr><th>应用套装 ID</th><td><code>com.jasonxiang.littlesproutdiary</code></td></tr>
+          <tr><th>开发与运营主体</th><td>项继强（Jiqiang Xiang · 个人独立开发者）</td></tr>
+          <tr><th>联系地址</th><td>中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋（邮编 130012）</td></tr>
+          <tr><th>技术支持邮箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>服务与收费说明</th><td>通过 Apple App Store 向家长用户提供服务；当前版本完全免费、无广告、无内购、无第三方追踪。</td></tr>
+          <tr><th>客服响应时效</th><td>邮件反馈将在 48 小时内回复处理。</td></tr>
+          <tr><th>隐私政策</th><td><a href="/littlesproutdiary/privacy/">查看完整隐私政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>小芽成長 — 把小小的第一次，慢慢寫成書</h2>
+        <p>專為家長設計的私密本機成長手帳：記錄日常圖文時光、身高體重實測曲線與個人看診筆記，內建三套繪本主題，無須註冊、零廣告、預設僅存本機。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">本機隱私保護</span>
+          <span class="pill">身高體重曲線</span>
+          <span class="pill">3 套繪本主題</span>
+          <span class="pill">加密時光備份</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>日常時光與照片記錄</strong><span>每筆記錄最多支援 6 張照片，匯入時自動移除 EXIF 與 GPS 原始中繼資料，安心保存每個成長瞬間。</span></div>
+          <div class="feat"><strong>身高體重成長曲線</strong><span>記錄身高（cm）與體重（kg），透過互動式圖表輕鬆追蹤每次變化。</span></div>
+          <div class="feat"><strong>個人看診與回診筆記</strong><span>整理醫院科別、診斷結果、醫囑用藥、單據照片與下次複診日期，所有健康資訊僅留存本機。</span></div>
+          <div class="feat"><strong>多孩檔案與加密備份</strong><span>支援多位孩子獨立檔案切換，並可將勾選的日常時光以 AES-256-GCM 加密匯出為 .sprout 備份至檔案或 iCloud 雲碟。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>營運主體與開發者資訊</h3>
+        <table class="kv">
+          <tr><th>應用名稱</th><td>小芽成長 - 寶寶成長記錄與健康手帳（Little Sprout Diary）</td></tr>
+          <tr><th>套裝 ID</th><td><code>com.jasonxiang.littlesproutdiary</code></td></tr>
+          <tr><th>開發與營運者</th><td>Jiqiang Xiang（獨立開發者）</td></tr>
+          <tr><th>聯絡地址</th><td>中國吉林省長春市高新區佳園路101號15棟（130012）</td></tr>
+          <tr><th>支援信箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>服務與收費</th><td>透過 Apple App Store 發行之個人成長手帳，目前完全免費、無廣告、無第三方追蹤。健康頁僅供個人紀錄，不提供診療建議。</td></tr>
+          <tr><th>隱私權政策</th><td><a href="/littlesproutdiary/privacy/">閱讀完整隱私權政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>ふたば日記 — 小さな「はじめて」を本のように残す育児日記</h2>
+        <p>保護者向けのローカル完結型・子ども成長記録アプリ。毎日の写真メモ、身長・体重グラフ、通院メモを子ども別にすっきり整理。アカウント登録不要・広告なし・3種類の絵本風テーマ対応。</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">端末内完結</span>
+          <span class="pill">身長・体重グラフ</span>
+          <span class="pill">3種類のテーマ</span>
+          <span class="pill">暗号化バックアップ</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>主な機能</h3>
+        <div class="grid">
+          <div class="feat"><strong>毎日の成長メモと写真</strong><span>1件につき最大6枚の写真を添付可能。取り込み時にEXIFや位置情報（GPS）を自動削除します。</span></div>
+          <div class="feat"><strong>身長・体重の推移グラフ</strong><span>cm・kgの数値を記録し、インタラクティブな折れ線グラフで成長の歩みをひと目で確認できます。</span></div>
+          <div class="feat"><strong>通院・受診メモ（端末内限定）</strong><span>病院名、診断メモ、処方・指示、書類写真、次回受診日を端末内のみに安全に整理できます。</span></div>
+          <div class="feat"><strong>兄弟管理と暗号化バックアップ</strong><span>複数のお子さまプロフィールをワンタップ切替。選択した日常メモのみパスワード暗号化（.sprout）で手動書き出し可能。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>運営者情報（特定商取引法に基づく表記準拠）</h3>
+        <table class="kv">
+          <tr><th>アプリ名</th><td>ふたば日記 - 育児記録・身長体重・通院メモ（Little Sprout Diary）</td></tr>
+          <tr><th>バンドルID</th><td><code>com.jasonxiang.littlesproutdiary</code></td></tr>
+          <tr><th>運営責任者</th><td>Jiqiang Xiang（個人開発者）</td></tr>
+          <tr><th>所在地</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>お問い合わせ</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48時間以内に返信）</td></tr>
+          <tr><th>利用料金・提供形態</th><td>App Store にて無料提供（広告なし・アプリ内課金なし）。通院メモは個人の備忘録であり医療アドバイスを提供するものではありません。</td></tr>
+          <tr><th>プライバシーポリシー</th><td><a href="/littlesproutdiary/privacy/">プライバシーポリシーを読む</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>새싹일기 — 아이의 작은 처음을 한 권의 책처럼</h2>
+        <p>부모를 위한 로컬 중심 아이 성장 일기 앱. 매일의 사진 이야기, 키·몸무게 성장 곡선, 병원 진료 메모를 아이별로 안전하게 기록하세요. 회원가입 없음 · 광고 없음 · 3가지 동화 테마.</p>
+        <div class="pills">
+          <span class="pill">iOS 17+</span>
+          <span class="pill">로컬 우선 보호</span>
+          <span class="pill">키·몸무게 곡선</span>
+          <span class="pill">3가지 감성 테마</span>
+          <span class="pill">AES-256 암호화 백업</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>주요 기능</h3>
+        <div class="grid">
+          <div class="feat"><strong>일상 순간 및 사진 기록</strong><span>기록당 최대 6장의 사진을 추가할 수 있으며, 가져오기 시 EXIF 및 GPS 위치 메타데이터가 자동 제거됩니다.</span></div>
+          <div class="feat"><strong>키·몸무게 성장 곡선</strong><span>cm와 kg 단위로 측정값을 기록하고 인터랙티브 차트로 성장 추이를 한눈에 살펴보세요.</span></div>
+          <div class="feat"><strong>개인 병원·진료 기록</strong><span>병원, 진단 내용, 의사 지시사항, 진료 서류 사진 및 다음 재진 날짜를 기기 내부에만 안전하게 보관합니다.</span></div>
+          <div class="feat"><strong>다자녀 프로필 &amp; 암호화 백업</strong><span>여러 아이의 기록을 간편하게 전환하고, 선택한 일상 순간만 비밀번호로 암호화된 .sprout 파일로 수동 백업할 수 있습니다.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>운영자 및 사업자 안내</h3>
+        <table class="kv">
+          <tr><th>앱 이름</th><td>새싹일기 - 육아일기·성장곡선·병원기록 (Little Sprout Diary)</td></tr>
+          <tr><th>번들 ID</th><td><code>com.jasonxiang.littlesproutdiary</code></td></tr>
+          <tr><th>개발 및 운영자</th><td>Jiqiang Xiang (개인 개발자)</td></tr>
+          <tr><th>소재지</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>고객 지원 이메일</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> (48시간 내 회신)</td></tr>
+          <tr><th>요금 및 운영 정책</th><td>Apple App Store 무료 제공 육아 기록 앱 (광고 없음 · 제3자 추적 없음 · 건강 탭은 개인 메모용이며 의료 조언을 제공하지 않음)</td></tr>
+          <tr><th>개인정보 처리방침</th><td><a href="/littlesproutdiary/privacy/">개인정보 처리방침 보기</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <footer>© 2026 Little Sprout Diary (Jiqiang Xiang) · <a href="/littlesproutdiary/privacy/">Privacy Policy</a> · <a href="/">All Apps</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "Little Sprout Diary", "zh-Hans": "小芽成长", "zh-Hant": "小芽成長", ja: "ふたば日記", ko: "새싹일기" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "Little Sprout Diary";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>

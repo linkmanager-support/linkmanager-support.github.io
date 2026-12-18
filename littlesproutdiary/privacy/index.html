@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Sprout Diary — Privacy Policy</title>
+  <link rel="icon" href="/littlesproutdiary/icon.jpg">
+  <link rel="apple-touch-icon" href="/littlesproutdiary/icon.jpg">
+  <style>
+    :root { --bg: #fdf5e8; --card: #fffdf9; --ink: #283812; --muted: #6b5f4b; --accent: #52792a; --border: #ebe1cf; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #161c12; --card: #1f2819; --ink: #eef4e5; --muted: #a6b497; --accent: #82b54b; --border: #313e28; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; margin-bottom: 18px; }
+    h2 { font-size: 17px; margin: 20px 0 6px; }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 20px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/littlesproutdiary/">
+        <img src="/littlesproutdiary/icon.jpg" alt="Little Sprout Diary">
+        <h1 id="brandTitle">Little Sprout Diary</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <div class="card" data-lang="en">
+      <div class="meta">Privacy Policy · Effective Date: December 18, 2026 · Operator: Jiqiang Xiang</div>
+      <h2>1. Audience &amp; Zero Data Collection</h2>
+      <p>Little Sprout Diary (<code>com.jasonxiang.littlesproutdiary</code>) is designed for parents and legal guardians. The app does not collect, transmit, sell, rent, or share any personal data. No account registration is required, and the app contains zero advertisements, analytics SDKs, crash trackers, or third-party servers.</p>
+      <h2>2. On-Device Storage &amp; Photo Metadata Stripping</h2>
+      <p>All child nicknames, optional birthdays, avatars, everyday stories, height and weight measurements, doctor visit details, and photos are stored exclusively on your device inside an app-private directory protected by iOS Complete File Protection (<code>FileProtectionType.complete</code>) and excluded from automatic iCloud/iTunes device backups. Photos selected via the system Photos Picker or captured with your camera are re-encoded locally as compressed JPEG copies with EXIF, GPS, and original metadata stripped; originals in your system Photos library are never modified.</p>
+      <h2>3. Camera Permission</h2>
+      <p>Camera access is requested only when you tap "Take Photo" to capture a child's moment, avatar, or visit document for the entry you are editing. Selecting existing photos uses Apple's out-of-process system Photos Picker and requires no broad photo library access.</p>
+      <h2>4. Manual Encrypted Backups (.sprout)</h2>
+      <p>The app never syncs automatically to any cloud. Only when you explicitly opt in individual everyday moments and export manually does the app generate a password-encrypted <code>.sprout</code> archive (PBKDF2-HMAC-SHA256 + AES-256-GCM) saved to a destination you pick in the iOS Files app (such as your personal iCloud Drive). Birthdays, avatars, height/weight records, and all doctor visit records are excluded by schema design and remain strictly on-device. The app does not store your backup password; if forgotten, backups cannot be decrypted.</p>
+      <h2>5. Retention &amp; Deletion</h2>
+      <p>On-device data stays until you delete individual entries, delete a child profile, or uninstall the app. Previously exported <code>.sprout</code> files in Files / iCloud Drive and originals in your Photos library remain under your own management.</p>
+      <h2>6. Operator &amp; Contact</h2>
+      <p>Operator: Jiqiang Xiang · Changchun, Jilin 130012, China. For privacy inquiries, email <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> or visit <a href="/littlesproutdiary/">Little Sprout Diary Support &amp; Operator Info</a>.</p>
+    </div>
+
+    <div class="card" data-lang="zh-Hans">
+      <div class="meta">隐私政策 · 生效日期：2026 年 12 月 18 日 · 运营主体：项继强 (Jiqiang Xiang)</div>
+      <h2>一、适用对象与零数据收集声明</h2>
+      <p>小芽成长（Little Sprout Diary，<code>com.jasonxiang.littlesproutdiary</code>）面向家长及合法监护人设计。应用不收集、不传输、不出售、不出租也不共享任何个人数据；无需注册登录，未集成任何广告、统计分析或第三方追踪 SDK，不连接任何开发者服务器。</p>
+      <h2>二、本机存储与照片元数据清理</h2>
+      <p>孩子的昵称、可选生日、头像、日常时光、身高体重、就诊记录与照片全部仅保存在您的设备私有目录内，启用了 iOS 完整文件保护（<code>FileProtectionType.complete</code>）并默认排除于系统自动备份之外。所有导入的照片均在本机重新编码为压缩 JPEG 副本，自动剥离 EXIF、GPS 定位等原始元数据，不会修改系统相册原件。</p>
+      <h2>三、相机与相册访问</h2>
+      <p>应用仅在您主动点击「拍照」时请求相机权限，用于拍摄成长照片、头像或就诊单据。从相册选图使用系统级隐私相册选择器（PhotosPicker），仅逐张读取您明确选中的照片，不申请完整相册访问权限。</p>
+      <h2>四、用户主动触发的加密备份（.sprout）</h2>
+      <p>应用不会进行任何后台自动云同步。仅当您手动勾选不含健康信息的日常时光并设置备份密码时，才会生成采用 PBKDF2-HMAC-SHA256 与 AES-256-GCM 加密的 <code>.sprout</code> 文件，由您通过系统「文件」选择器自主保存至本机或个人 iCloud 云盘。生日、头像、身高体重及全部就诊记录在备份数据结构中严格排除，始终仅存本机。应用不保存备份密码，遗忘密码将无法恢复。</p>
+      <h2>五、数据保留与删除</h2>
+      <p>本机记录保留至您主动删除单条记录、删除孩子档案或卸载应用为止。您自行导出到「文件」/ iCloud 云盘的备份文件以及系统相册原件不受应用内删除操作影响，请按需自行管理。</p>
+      <h2>六、运营主体与联系方式</h2>
+      <p>运营主体：项继强（个人独立开发者，中国吉林省长春市高新区佳园路101号15栋）。如有任何隐私问题，请联系 <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> 或访问 <a href="/littlesproutdiary/">小芽成长支持与经营信息页</a>。</p>
+    </div>
+
+    <div class="card" data-lang="zh-Hant">
+      <div class="meta">隱私權政策 · 生效日期：2026 年 12 月 18 日 · 營運者：Jiqiang Xiang</div>
+      <h2>零資料蒐集聲明</h2>
+      <p>小芽成長（Little Sprout Diary）面向家長與監護人設計。本應用不蒐集、不傳輸亦不分享任何個人資料，無須註冊帳號，不含任何廣告、統計分析或第三方追蹤工具。</p>
+      <h2>本機保護與照片中繼資料移除</h2>
+      <p>所有孩子檔案、照片、身高體重與看診紀錄皆儲存於本機受 iOS 完整檔案保護（FileProtectionComplete）的目錄內，且排除於系統自動備份之外。匯入的照片皆會自動移除 EXIF 與 GPS 等原始中繼資料，不會修改系統相簿原檔。</p>
+      <h2>手動加密備份（.sprout）</h2>
+      <p>本應用不提供背景自動同步。僅在您主動勾選日常時光並設定密碼後，才會產生 AES-256-GCM 加密的 <code>.sprout</code> 備份檔供您儲存至「檔案」或個人 iCloud 雲碟。生日、頭像、身高體重與看診紀錄永遠不會寫入備份檔。</p>
+      <h2>刪除與聯絡資訊</h2>
+      <p>您可隨時刪除單筆紀錄、刪除整個孩子檔案或解除安裝應用。營運者：Jiqiang Xiang · 聯絡信箱：<a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/littlesproutdiary/">小芽成長支援與營運資訊頁</a>。</p>
+    </div>
+
+    <div class="card" data-lang="ja">
+      <div class="meta">プライバシーポリシー · 発効日：2026年12月18日 · 運営者：Jiqiang Xiang</div>
+      <h2>個人情報の収集について</h2>
+      <p>ふたば日記（Little Sprout Diary）は保護者向けのアプリです。個人情報の収集・送信・販売・共有は一切行いません。アカウント登録不要で、広告・アクセス解析・サードパーティ追跡ツールを一切含みません。</p>
+      <h2>端末内保護と写真メタデータの削除</h2>
+      <p>プロフィール、写真、身長・体重、通院メモはすべて端末内のiOSファイル保護領域にのみ保存され、自動バックアップの対象外となります。追加された写真はEXIF・GPS位置情報を自動削除したうえで保存されます。</p>
+      <h2>手動暗号化バックアップ（.sprout）</h2>
+      <p>自動クラウド同期は行いません。利用者が明示的に選択した日常メモのみ、パスワード暗号化（PBKDF2 + AES-256-GCM）された <code>.sprout</code> ファイルとして「ファイル」またはiCloud Driveへ手動保存できます。誕生日・アイコン・身長体重・通院記録はバックアップに一切含まれません。</p>
+      <h2>運営者・お問い合わせ</h2>
+      <p>運営責任者：Jiqiang Xiang · メール：<a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/littlesproutdiary/">ふたば日記 サポート・運営情報</a></p>
+    </div>
+
+    <div class="card" data-lang="ko">
+      <div class="meta">개인정보 처리방침 · 시행일: 2026년 12월 18일 · 운영자: Jiqiang Xiang</div>
+      <h2>개인정보 수집 안 함</h2>
+      <p>새싹일기(Little Sprout Diary)는 부모 및 보호자를 위한 앱입니다. 어떠한 개인정보도 수집, 전송, 판매 또는 공유하지 않으며 회원가입, 광고, 분석 및 제3자 추적 SDK가 전혀 포함되어 있지 않습니다.</p>
+      <h2>로컬 저장 및 사진 메타데이터 제거</h2>
+      <p>모든 아이 프로필, 사진, 키·몸무게, 병원 진료 기록은 iOS 전체 파일 보호가 적용된 기기 내부에만 저장되며 자동 백업에서 제외됩니다. 가져온 사진은 EXIF 및 GPS 메타데이터가 자동으로 제거된 사본으로 저장됩니다.</p>
+      <h2>수동 암호화 백업(.sprout)</h2>
+      <p>자동 클라우드 동기화를 수행하지 않습니다. 사용자가 직접 선택한 일상 순간만 비밀번호 기반 AES-256-GCM 암호화 <code>.sprout</code> 파일로 내보내 「파일」 또는 개인 iCloud Drive에 저장할 수 있습니다. 생일, 프로필 사진, 키·몸무게 및 모든 진료 기록은 백업에 포함되지 않습니다.</p>
+      <h2>운영자 및 문의처</h2>
+      <p>운영자: Jiqiang Xiang · 이메일: <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/littlesproutdiary/">새싹일기 지원 및 운영자 안내</a></p>
+    </div>
+
+    <footer>© 2026 Little Sprout Diary (Jiqiang Xiang) · <a href="/littlesproutdiary/">Support &amp; Business Info</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "Little Sprout Diary", "zh-Hans": "小芽成长", "zh-Hant": "小芽成長", ja: "ふたば日記", ko: "새싹일기" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "Little Sprout Diary";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
