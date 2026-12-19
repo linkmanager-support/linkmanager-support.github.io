@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xterms — Privacy Policy</title>
+  <link rel="icon" href="/xterms/icon.jpg">
+  <link rel="apple-touch-icon" href="/xterms/icon.jpg">
+  <style>
+    :root { --bg: #eef4fc; --card: #ffffff; --ink: #0c172a; --muted: #4b5d78; --accent: #0284c7; --border: #d8e4f2; --code-bg: #e6effa; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #070b13; --card: #111827; --ink: #eaf2ff; --muted: #9cb0cc; --accent: #00d4ff; --border: #1e2d45; --code-bg: #182338; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 740px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 42px; height: 42px; border-radius: 10px; }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 6px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #05131f; font-weight: 600; border-color: var(--accent); }
+    @media (prefers-color-scheme: light) {
+      .langs button.active { color: #ffffff; }
+    }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 24px; margin-bottom: 18px; }
+    h2 { font-size: 17px; margin: 20px 0 6px; }
+    h2:first-child { margin-top: 0; }
+    p { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
+    code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 20px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/xterms/">
+        <img src="/xterms/icon.jpg" alt="xterms">
+        <h1 id="brandTitle">xterms</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <div class="card" data-lang="en">
+      <div class="meta">Privacy Policy · Effective Date: December 19, 2026 · Operator: Jiqiang Xiang</div>
+      <h2>1. Zero Data Collection</h2>
+      <p>xterms (Bundle ID: <code>jason.xiang</code>, available for iOS and macOS) does not collect, transmit, sell, rent, or share any personal data. No account sign-up is required, and the app contains zero advertisements, analytics SDKs, crash-reporting trackers, or developer-operated cloud servers.</p>
+      <h2>2. Direct User-Initiated SSH, SFTP &amp; Port-Forwarding Connections</h2>
+      <p>Network connections are initiated exclusively by you to the SSH/SFTP host addresses and ports you configure. All terminal traffic, file transfers, and port-forwarding tunnels communicate directly between your device and your chosen remote servers over encrypted SSH2 channels. The developer never intercepts, proxies, logs, or accesses your hostnames, credentials, private keys, commands, or files.</p>
+      <h2>3. Local Storage &amp; Credential Protection</h2>
+      <p>Your saved server hosts, multi-level host groups, quick commands, port-forwarding rules, and app preferences are stored locally inside the app sandbox on your iPhone, iPad, or Mac. Saved passwords and SSH private key data are encrypted locally with AES-256, and iOS storage is protected by iOS Complete File Protection (<code>NSFileProtectionComplete</code>). xterms does not use background iCloud or CloudKit sync.</p>
+      <h2>4. Device Permissions Explained</h2>
+      <p><strong>Biometrics (Face ID / Touch ID):</strong> Used solely on-device via Apple's LocalAuthentication framework when you opt in to biometric app lock; biometric templates never leave your device.<br>
+      <strong>Local Network:</strong> Requested so you can connect via SSH/SFTP to servers on your local area network (LAN).<br>
+      <strong>Files &amp; Downloads:</strong> Accessed only when you explicitly pick an SSH key file, import/export a JSON host group backup, upload a file via SFTP, or save a downloaded SFTP file through the system Files picker, macOS Save panel, or iOS share sheet.</p>
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>All data stays on your device until you delete individual connections, clear settings, or uninstall xterms. Any JSON backups or downloaded SFTP files you explicitly saved to Files, Downloads, or iCloud Drive remain under your own management.</p>
+      <h2>6. Operator &amp; Contact</h2>
+      <p>Operator: Jiqiang Xiang · Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China. For privacy inquiries, email <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> or visit <a href="/xterms/">xterms Support &amp; Operator Info</a>.</p>
+    </div>
+
+    <div class="card" data-lang="zh-Hans">
+      <div class="meta">隐私政策 · 生效日期：2026 年 12 月 19 日 · 运营主体：项继强 (Jiqiang Xiang)</div>
+      <h2>一、零数据收集声明</h2>
+      <p>xterms终端（套装 ID：<code>jason.xiang</code>，支持 iOS 与 macOS）不收集、不传输、不出售、不出租也不共享任何个人数据。无需注册账号，应用内不含任何广告、统计分析、崩溃追踪 SDK 或开发者自建云端服务器。</p>
+      <h2>二、直连用户配置的 SSH / SFTP 与端口转发</h2>
+      <p>应用仅在您主动操作时向您自行填写的 SSH / SFTP 服务器发起直连。所有终端会话、文件传输与端口转发隧道均通过 SSH2 加密通道在您的设备与目标服务器之间直接通信；开发者绝不中转、记录或获取您的主机地址、密码、私钥、命令或文件内容。</p>
+      <h2>三、本机加密存储与安全保护</h2>
+      <p>所有主机列表、多级分组、快捷命令、端口转发规则及偏好设置均仅保存在您设备的应用沙盒内。已保存的密码与 SSH 私钥采用本地 AES-256 加密存储，iOS 端同时启用系统完整文件保护（<code>NSFileProtectionComplete</code>）。本应用不进行任何后台 iCloud / CloudKit 自动同步。</p>
+      <h2>四、系统权限用途说明</h2>
+      <p><strong>面容 ID / 触控 ID：</strong> 仅在您开启生物识别应用锁时于本机调用系统 LocalAuthentication 验证身份，生物特征信息永不离开设备。<br>
+      <strong>本地网络：</strong> 仅用于连接您局域网（LAN）内的 SSH / SFTP 服务器与开发设备。<br>
+      <strong>文件与下载目录：</strong> 仅在您主动选择 SSH 私钥文件、导入/导出 JSON 分组配置、上传 SFTP 文件或通过系统文件选择器/分享菜单保存下载文件时按需访问。</p>
+      <h2>五、数据保留与删除</h2>
+      <p>所有记录均保存在本机，您可随时在应用内删除单条连接、分组或卸载应用以彻底清除。您自行保存至系统「文件」、下载目录或个人 iCloud 云盘的文件由您自行管理。</p>
+      <h2>六、运营主体与联系方式</h2>
+      <p>运营主体：项继强（个人独立开发者，中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋，邮编 130012）。如有隐私疑问，请联系 <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> 或访问 <a href="/xterms/">xterms 支持与经营信息页</a>。</p>
+    </div>
+
+    <div class="card" data-lang="zh-Hant">
+      <div class="meta">隱私權政策 · 生效日期：2026 年 12 月 19 日 · 營運者：Jiqiang Xiang</div>
+      <h2>一、零資料蒐集聲明</h2>
+      <p>xterms終端（套裝 ID：<code>jason.xiang</code>，支援 iOS 與 macOS）不蒐集、不傳輸亦不分享任何個人資料。無須註冊帳號，不含任何廣告、分析或第三方追蹤工具，不連線任何開發者伺服器。</p>
+      <h2>二、直接連線與本機加密儲存</h2>
+      <p>所有 SSH 終端、SFTP 傳輸與連接埠轉發皆於您的裝置與您指定的遠端伺服器之間直接進行加密通訊。主機設定、分組、指令與 AES-256 加密憑證皆僅存於本機沙盒，iOS 端並啟用 <code>NSFileProtectionComplete</code> 完整檔案保護，不執行背景 iCloud 同步。</p>
+      <h2>三、裝置權限說明</h2>
+      <p>Face ID / Touch ID 僅用於本機解鎖應用；區域網路權限僅用於連線區域網路內的 SSH/SFTP 伺服器；檔案權限僅於您主動匯入私鑰、備份 JSON 或儲存下載檔案時使用。</p>
+      <h2>四、營運者與聯絡資訊</h2>
+      <p>營運者：Jiqiang Xiang · 聯絡信箱：<a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/xterms/">xterms 支援與營運資訊頁</a>。</p>
+    </div>
+
+    <div class="card" data-lang="ja">
+      <div class="meta">プライバシーポリシー · 発効日：2026年12月19日 · 運営者：Jiqiang Xiang</div>
+      <h2>1. 個人情報の非収集</h2>
+      <p>xterms端末（バンドルID：<code>jason.xiang</code>、iOS・macOS対応）は、個人情報の収集・送信・販売・共有を一切行いません。アカウント登録不要で、広告・解析・サードパーティ追跡 SDK および開発者管理サーバーは一切含まれません。</p>
+      <h2>2. 直接 SSH/SFTP 通信と端末内暗号化保存</h2>
+      <p>SSH ターミナル・SFTP・ポート転送の通信は、利用者が設定したリモートサーバーと端末間で直接暗号化通信されます。ホスト情報、グループ、クイックコマンド、AES-256 で暗号化された認証情報はすべて端末内のサンドボックスにのみ保存され、iOS では <code>NSFileProtectionComplete</code> により保護されます。バックグラウンドでの自動 iCloud 同期は行いません。</p>
+      <h2>3. 権限の利用目的</h2>
+      <p>Face ID / Touch ID は端末内ロック解除のみ、ローカルネットワーク権限は LAN 上の SSH/SFTP サーバー接続のみ、ファイルアクセスは利用者が明示的に鍵ファイル・JSON バックアップ・SFTP ダウンロードを操作した際にのみ使用されます。</p>
+      <h2>4. 運営者・お問い合わせ</h2>
+      <p>運営責任者：Jiqiang Xiang · メール：<a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/xterms/">xterms サポート・運営情報</a></p>
+    </div>
+
+    <div class="card" data-lang="ko">
+      <div class="meta">개인정보 처리방침 · 시행일: 2026년 12월 19일 · 운영자: Jiqiang Xiang</div>
+      <h2>1. 개인정보 수집 안 함</h2>
+      <p>xterms터미널(번들 ID: <code>jason.xiang</code>, iOS 및 macOS 지원)은 어떠한 개인정보도 수집, 전송, 판매 또는 공유하지 않습니다. 회원가입이 필요 없으며 광고, 분석 및 제3자 추적 SDK나 개발자 서버가 전혀 포함되어 있지 않습니다.</p>
+      <h2>2. 직접 SSH/SFTP 연결 및 로컬 암호화 저장</h2>
+      <p>모든 SSH 터미널, SFTP 파일 전송 및 포트 포워딩 통신은 사용자의 기기와 사용자가 직접 설정한 원격 서버 간에 암호화되어 직접 연결됩니다. 호스트 목록, 그룹, 퀵 커맨드 및 AES-256 암호화 자격 증명은 기기 내부 샌드박스에만 저장되며 iOS에서는 <code>NSFileProtectionComplete</code> 파일 보호가 적용됩니다. 백그라운드 iCloud 동기화는 사용하지 않습니다.</p>
+      <h2>3. 기기 권한 안내</h2>
+      <p>Face ID / Touch ID는 선택적 앱 잠금 해제에만, 로컬 네트워크 권한은 LAN 내 SSH/SFTP 서버 연결에만, 파일 접근 권한은 사용자가 개인키·JSON 백업·SFTP 다운로드 파일을 직접 선택할 때만 사용됩니다.</p>
+      <h2>4. 운영자 및 문의처</h2>
+      <p>운영자: Jiqiang Xiang · 이메일: <a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> · <a href="/xterms/">xterms 지원 및 운영자 안내</a></p>
+    </div>
+
+    <footer>© 2026 xterms (Jiqiang Xiang) · <a href="/xterms/">Support &amp; Business Info</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "xterms", "zh-Hans": "xterms终端", "zh-Hant": "xterms終端", ja: "xterms端末", ko: "xterms터미널" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "xterms";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>

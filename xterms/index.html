@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xterms — Professional SSH Terminal, SFTP Client &amp; Port Forwarding for iOS &amp; macOS</title>
+  <link rel="icon" href="/xterms/icon.jpg">
+  <link rel="apple-touch-icon" href="/xterms/icon.jpg">
+  <meta name="description" content="xterms (xterms终端 / xterms終端 / xterms端末 / xterms터미널) is a private, local-first SSH terminal, SFTP file manager, remote code editor, and port forwarding client for iPhone, iPad, and Mac — featuring 8 custom themes, multi-level host groups, quick commands, and Face ID / Touch ID security.">
+  <style>
+    :root { --bg: #eef4fc; --card: #ffffff; --ink: #0c172a; --muted: #4b5d78; --accent: #0284c7; --accent-soft: #e0f2fe; --border: #d8e4f2; --code-bg: #e6effa; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #070b13; --card: #111827; --ink: #eaf2ff; --muted: #9cb0cc; --accent: #00d4ff; --accent-soft: #102a3d; --border: #1e2d45; --code-bg: #182338; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 14px rgba(0, 180, 255, 0.28); }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #05131f; font-weight: 600; border-color: var(--accent); }
+    @media (prefers-color-scheme: light) {
+      .langs button.active { color: #ffffff; }
+    }
+    .hero { background: linear-gradient(135deg, #0b162c 0%, #0e2a47 55%, #0a3c48 100%); color: #f0f8ff; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; border: 1px solid rgba(0, 229, 255, 0.22); }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.01em; }
+    .hero p { margin: 0 0 16px; color: rgba(232, 245, 255, 0.92); font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(0, 229, 255, 0.16); border: 1px solid rgba(16, 245, 160, 0.35); color: #d6fbff; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+    .feat span { font-size: 13px; color: var(--muted); }
+    .kv { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .kv tr { border-bottom: 1px solid var(--border); }
+    .kv tr:last-child { border-bottom: none; }
+    .kv th { text-align: left; padding: 9px 12px 9px 0; color: var(--ink); font-weight: 600; width: 34%; vertical-align: top; }
+    .kv td { padding: 9px 0; color: var(--muted); }
+    code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/xterms/">
+        <img src="/xterms/icon.jpg" alt="xterms">
+        <h1 id="brandTitle">xterms</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <h2>xterms — Professional SSH Terminal &amp; SFTP Client</h2>
+        <p>Manage Linux &amp; Unix servers seamlessly across iPhone, iPad, and Mac. Full xterm-256color terminal emulation, SFTP file browser &amp; remote syntax-highlighted editor, Local/Remote/SOCKS port forwarding, quick commands, and 8 craft themes — 100% local-first, ad-free, and zero telemetry.</p>
+        <div class="pills">
+          <span class="pill">iOS 15+ &amp; macOS 12+</span>
+          <span class="pill">xterm-256color SSH2</span>
+          <span class="pill">SFTP + Code Editor</span>
+          <span class="pill">Port Forwarding</span>
+          <span class="pill">8 Built-In Themes</span>
+          <span class="pill">Local-First Privacy</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>Full SSH2 Terminal</strong><span>Smooth xterm-256color rendering, sticky mobile shortcut keys (Ctrl, Tab, Esc, arrows &amp; symbols), and multi-tab terminal sessions on macOS.</span></div>
+          <div class="feat"><strong>SFTP Manager &amp; Remote Editor</strong><span>Browse remote directories, upload/download files, manage chmod permissions, edit files with syntax highlighting, and open native multi-window editors on macOS.</span></div>
+          <div class="feat"><strong>Port Forwarding &amp; Tunneling</strong><span>Create, start, and stop Local, Remote, and Dynamic (SOCKS) SSH tunnels to access private databases, dashboards, and internal services securely.</span></div>
+          <div class="feat"><strong>Multi-Level Host Groups</strong><span>Organize servers in up to 3 nested group levels with custom icons &amp; colors, password or SSH private key auth, and JSON import/export backup.</span></div>
+          <div class="feat"><strong>Quick Commands Library</strong><span>Built-in DevOps presets plus custom reusable command snippets with one-tap execution and execution history.</span></div>
+          <div class="feat"><strong>8 Themes &amp; Biometric Security</strong><span>Switch between Obsidian Cyber, Glacier Blueprint, Starlight ACG, Pop Bento, Cyberpunk Synth, Matcha Forest, Retro Matrix CRT, and Warm Paper, protected by Face ID / Touch ID and local AES-256 encrypted credential storage.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>FAQ &amp; Support</h3>
+        <ul>
+          <li><strong>Where are my hosts, passwords, and SSH keys stored?</strong> All connection profiles, host groups, port-forwarding rules, and encrypted credentials are stored strictly on your local device. xterms has no cloud backend, requires no account sign-up, and never sends your server details to any third party.</li>
+          <li><strong>Why does xterms ask for Local Network access?</strong> When connecting to servers on your home or office LAN (such as <code>192.168.x.x</code>, <code>10.x.x.x</code>, Raspberry Pi, NAS, or lab VMs), iOS and macOS require Local Network permission so SSH and SFTP sockets can reach local hosts.</li>
+          <li><strong>How do I save downloaded SFTP files or export host configs?</strong> Use the built-in system Files picker or share sheet to save downloaded SFTP files or JSON configuration backups to On My iPhone/iPad, Downloads on Mac, or your personal iCloud Drive folder.</li>
+          <li><strong>Need help or want to report a bug?</strong> Email us with your device model, OS version, and steps to reproduce — we respond within 48 business hours.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>Operator &amp; Business Information</h3>
+        <table class="kv">
+          <tr><th>App Name</th><td>xterms: SSH Terminal &amp; SFTP</td></tr>
+          <tr><th>Supported Platforms</th><td>iOS (iPhone &amp; iPad, iOS 15.0+) &amp; macOS (macOS 12.0+)</td></tr>
+          <tr><th>Bundle Identifier</th><td><code>jason.xiang</code></td></tr>
+          <tr><th>Developer / Operator</th><td>Jiqiang Xiang (Independent Apple Platform Developer)</td></tr>
+          <tr><th>Operating Address</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Business &amp; Pricing Model</th><td>Free universal developer tool distributed on the Apple App Store &amp; Mac App Store. No advertisements, no subscriptions, no third-party tracking, and no data collection.</td></tr>
+          <tr><th>Support Response</th><td>Email inquiries answered within 48 business hours.</td></tr>
+          <tr><th>Privacy Policy</th><td><a href="/xterms/privacy/">Read Full Privacy Policy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>xterms终端 — 跨平台专业 SSH 终端与 SFTP 客户端</h2>
+        <p>为开发者与运维工程师打造的 iPhone、iPad 与 Mac 全能 SSH 客户端。集 xterm-256color 终端仿真、SFTP 远程文件管理与语法高亮代码编辑器、本地/远程/SOCKS 端口转发、快捷命令库与 8 套精品主题于一体——无需登录、零广告、纯本地隐私安全。</p>
+        <div class="pills">
+          <span class="pill">iOS 15+ &amp; macOS 12+</span>
+          <span class="pill">xterm-256color SSH2</span>
+          <span class="pill">SFTP + 远程编辑器</span>
+          <span class="pill">端口转发隧道</span>
+          <span class="pill">8 套原创主题</span>
+          <span class="pill">零广告本地优先</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>全功能 SSH2 终端</strong><span>原生 xterm-256color 终端体验；移动端配备粘性 Ctrl / Tab / Esc / 方向键与常用符号快捷键栏，macOS 支持多标签页并行会话。</span></div>
+          <div class="feat"><strong>SFTP 文件管理与代码编辑</strong><span>支持远程目录浏览、文件上传与下载、权限（chmod）修改、内置语法高亮编辑，以及 macOS 独立原生多窗口 SFTP 编辑器。</span></div>
+          <div class="feat"><strong>本地 / 远程 / SOCKS 端口转发</strong><span>一站式配置并启停本地、远程与动态（SOCKS）SSH 隧道，安全直连内网数据库、监控面板与研发环境。</span></div>
+          <div class="feat"><strong>多级主机分组与 JSON 备份</strong><span>支持最多 3 级嵌套分组、自定义图标与颜色、密码与 SSH 私钥认证，并支持主机与分组配置一键 JSON 导入导出。</span></div>
+          <div class="feat"><strong>快捷命令库与执行历史</strong><span>内置常用 Linux 运维预设命令并支持自定义脚本片段，终端内一键触发执行，告别手机重复输入。</span></div>
+          <div class="feat"><strong>8 套视觉主题与生物识别锁</strong><span>黑曜极客、晴空蓝调、星穹二次元、萌趣卡通、赛博霓虹、森屿护眼、复古绿屏、极简暖砂随心切换；支持 Face ID / 触控 ID 应用锁与本地 AES-256 加密存储。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>常见问题与技术支持</h3>
+        <ul>
+          <li><strong>主机配置、密码与私钥保存在哪里？</strong> 所有服务器地址、分组、转发规则及加密凭据仅保存在您的本机设备中。xterms 不设开发者云端服务器，无需注册账号，绝不上传或收集任何连接信息。</li>
+          <li><strong>为什么会请求「本地网络」权限？</strong> 当您通过 SSH/SFTP 连接局域网服务器（如 <code>192.168.x.x</code>、内网 NAS、树莓派或测试虚拟机）时，iOS / macOS 需要该权限才允许建立局域网连接。</li>
+          <li><strong>SFTP 下载文件与配置备份如何保存？</strong> 可通过系统「文件」选择器、分享菜单或 macOS 下载目录，自主保存至本机或个人 iCloud 云盘，无需后台静默同步。</li>
+          <li><strong>遇到问题如何反馈？</strong> 请发送邮件至支持邮箱并附上设备型号与系统版本，我们将在 48 小时内回复处理。</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>经营主体与开发者信息</h3>
+        <table class="kv">
+          <tr><th>应用名称</th><td>xterms终端 - 专业SSH与SFTP客户端（xterms）</td></tr>
+          <tr><th>支持平台</th><td>iOS（iPhone / iPad，iOS 15.0+）及 macOS（macOS 12.0+）</td></tr>
+          <tr><th>应用套装 ID</th><td><code>jason.xiang</code></td></tr>
+          <tr><th>开发与运营主体</th><td>项继强（Jiqiang Xiang · 个人独立开发者）</td></tr>
+          <tr><th>联系地址</th><td>中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋（邮编 130012）</td></tr>
+          <tr><th>技术支持邮箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>服务与收费说明</th><td>通过 Apple App Store 及 Mac App Store 全球免费发行；无广告、无内购、无第三方追踪、零数据收集。</td></tr>
+          <tr><th>客服响应时效</th><td>邮件反馈将在 48 小时内回复处理。</td></tr>
+          <tr><th>隐私政策</th><td><a href="/xterms/privacy/">查看完整隐私政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>xterms終端 — 跨平台專業 SSH 終端與 SFTP 用戶端</h2>
+        <p>專為開發者與系統管理員打造的 iPhone、iPad 與 Mac 全功能 SSH 工具。整合 xterm-256color 終端模擬、SFTP 檔案管理與語法高亮編輯器、本地／遠端／SOCKS 連接埠轉發、快捷指令庫與 8 套質感主題——免登入、零廣告、本機隱私優先。</p>
+        <div class="pills">
+          <span class="pill">iOS 15+ &amp; macOS 12+</span>
+          <span class="pill">xterm-256color SSH2</span>
+          <span class="pill">SFTP + 遠端編輯器</span>
+          <span class="pill">連接埠轉發</span>
+          <span class="pill">8 套原創主題</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>全功能 SSH2 終端</strong><span>流暢的 xterm-256color 終端支援；行動端提供粘性 Ctrl / Tab / Esc / 方向鍵快捷列，macOS 支援多分頁並行工作階段。</span></div>
+          <div class="feat"><strong>SFTP 檔案管理與程式碼編輯</strong><span>遠端目錄瀏覽、上傳下載、權限（chmod）設定、內建語法高亮編輯器，以及 macOS 獨立原生多視窗編輯器。</span></div>
+          <div class="feat"><strong>連接埠轉發隧道</strong><span>支援本地、遠端與動態（SOCKS）SSH 隧道管理，安全存取內網資料庫與服務。</span></div>
+          <div class="feat"><strong>多層級主機分組與安全保護</strong><span>最多 3 層巢狀分組、JSON 匯入匯出備份、快捷指令庫、8 套視覺主題，並具備 Face ID / Touch ID 鎖定與本機 AES-256 加密儲存。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>營運主體與開發者資訊</h3>
+        <table class="kv">
+          <tr><th>應用名稱</th><td>xterms終端 - 專業SSH與SFTP用戶端（xterms）</td></tr>
+          <tr><th>支援平台</th><td>iOS（iPhone / iPad，iOS 15.0+）與 macOS（macOS 12.0+）</td></tr>
+          <tr><th>套裝 ID</th><td><code>jason.xiang</code></td></tr>
+          <tr><th>開發與營運者</th><td>Jiqiang Xiang（獨立開發者）</td></tr>
+          <tr><th>聯絡地址</th><td>中國吉林省長春市高新區佳園路101號15棟（130012）</td></tr>
+          <tr><th>支援信箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48 小時內回覆）</td></tr>
+          <tr><th>服務與收費</th><td>透過 Apple App Store 與 Mac App Store 免費發行；無廣告、無內購、無第三方追蹤。</td></tr>
+          <tr><th>隱私權政策</th><td><a href="/xterms/privacy/">閱讀完整隱私權政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>xterms端末 — iOS・macOS対応 プロフェッショナル SSH &amp; SFTP クライアント</h2>
+        <p>開発者・システム管理者向けのローカル完結型 SSH ターミナル＆SFTP 管理アプリ。xterm-256color 対応端末、SFTP ファイル管理・シンタックスハイライト編集、ローカル／リモート／SOCKS ポート転送、クイックコマンド、8種類のカスタムテーマを搭載。アカウント登録不要・広告なし。</p>
+        <div class="pills">
+          <span class="pill">iOS 15+ &amp; macOS 12+</span>
+          <span class="pill">xterm-256color SSH2</span>
+          <span class="pill">SFTP・コード編集</span>
+          <span class="pill">ポート転送</span>
+          <span class="pill">8種類のテーマ</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>主な機能</h3>
+        <div class="grid">
+          <div class="feat"><strong>高機能 SSH2 ターミナル</strong><span>xterm-256color 完全互換。モバイル向け Ctrl / Tab / Esc / 矢印ショートカットバーや macOS マルチタブセッションに対応。</span></div>
+          <div class="feat"><strong>SFTP 管理＆リモートエディタ</strong><span>アップロード・ダウンロード・chmod 権限変更・シンタックスハイライト編集に加え、macOS では独立マルチウィンドウ編集に対応。</span></div>
+          <div class="feat"><strong>ポートフォワーディング</strong><span>ローカル・リモート・動的（SOCKS）ポート転送を直感的に作成・開始・停止できます。</span></div>
+          <div class="feat"><strong>階層グループ管理＆強固な保護</strong><span>最大3階層のホストグループ、JSON インポート／エクスポート、クイックコマンド、8種のテーマ、Face ID / Touch ID ロックと端末内 AES-256 暗号化保存に対応。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>運営者情報（特定商取引法に基づく表記準拠）</h3>
+        <table class="kv">
+          <tr><th>アプリ名</th><td>xterms端末 - SSH・SFTPクライアント（xterms）</td></tr>
+          <tr><th>対応OS</th><td>iOS 15.0以降（iPhone / iPad）・macOS 12.0以降</td></tr>
+          <tr><th>バンドルID</th><td><code>jason.xiang</code></td></tr>
+          <tr><th>運営責任者</th><td>Jiqiang Xiang（個人開発者）</td></tr>
+          <tr><th>所在地</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>お問い合わせ</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48時間以内に返信）</td></tr>
+          <tr><th>利用料金・提供形態</th><td>App Store / Mac App Store にて無料提供（広告なし・アプリ内課金なし・第三者追跡なし）。</td></tr>
+          <tr><th>プライバシーポリシー</th><td><a href="/xterms/privacy/">プライバシーポリシーを読む</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>xterms터미널 — iOS · macOS 전문 SSH 터미널 및 SFTP 클라이언트</h2>
+        <p>개발자와 시스템 관리자를 위한 로컬 우선 SSH &amp; SFTP 클라이언트. xterm-256color 터미널, SFTP 원격 파일 관리 및 구문 강조 코드 편집기, 로컬/원격/SOCKS 포트 포워딩, 퀵 커맨드, 8가지 커스텀 테마를 제공합니다. 회원가입 없음 · 광고 없음.</p>
+        <div class="pills">
+          <span class="pill">iOS 15+ &amp; macOS 12+</span>
+          <span class="pill">xterm-256color SSH2</span>
+          <span class="pill">SFTP · 코드 편집기</span>
+          <span class="pill">포트 포워딩</span>
+          <span class="pill">8가지 테마</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>주요 기능</h3>
+        <div class="grid">
+          <div class="feat"><strong>완전한 SSH2 터미널</strong><span>부드러운 xterm-256color 호환성, 모바일 전용 Ctrl/Tab/Esc/방향키 단축 바, macOS 멀티 탭 세션을 지원합니다.</span></div>
+          <div class="feat"><strong>SFTP 파일 관리 &amp; 원격 편집기</strong><span>원격 파일 업로드/다운로드, chmod 권한 변경, 구문 강조 편집 및 macOS 독립 멀티 윈도우 편집기를 제공합니다.</span></div>
+          <div class="feat"><strong>포트 포워딩 터널링</strong><span>로컬, 원격, 동적(SOCKS) SSH 터널 규칙을 간편하게 생성·시작·중지할 수 있습니다.</span></div>
+          <div class="feat"><strong>다단계 호스트 그룹 &amp; 보안</strong><span>최대 3단계 그룹 관리, JSON 가져오기/내보내기, 퀵 커맨드, 8가지 테마, Face ID / Touch ID 잠금 및 기기 내 AES-256 암호화 저장을 지원합니다.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>운영자 및 사업자 안내</h3>
+        <table class="kv">
+          <tr><th>앱 이름</th><td>xterms터미널 - SSH·SFTP 클라이언트 (xterms)</td></tr>
+          <tr><th>지원 플랫폼</th><td>iOS 15.0 이상 (iPhone / iPad) 및 macOS 12.0 이상</td></tr>
+          <tr><th>번들 ID</th><td><code>jason.xiang</code></td></tr>
+          <tr><th>개발 및 운영자</th><td>Jiqiang Xiang (개인 개발자)</td></tr>
+          <tr><th>소재지</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>고객 지원 이메일</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> (48시간 내 회신)</td></tr>
+          <tr><th>요금 및 운영 정책</th><td>Apple App Store / Mac App Store 무료 제공 개발자 도구 (광고 없음 · 인앱 결제 없음 · 제3자 추적 없음)</td></tr>
+          <tr><th>개인정보 처리방침</th><td><a href="/xterms/privacy/">개인정보 처리방침 보기</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <footer>© 2026 xterms (Jiqiang Xiang) · <a href="/xterms/privacy/">Privacy Policy</a> · <a href="/">All Apps</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "xterms", "zh-Hans": "xterms终端", "zh-Hant": "xterms終端", ja: "xterms端末", ko: "xterms터미널" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "xterms";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
