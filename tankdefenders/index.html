@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tank Defenders — Retro 60 FPS Arcade Tank Shooter &amp; 2P Bluetooth Co-op for iPhone</title>
+  <link rel="icon" href="/tankdefenders/icon.jpg">
+  <link rel="apple-touch-icon" href="/tankdefenders/icon.jpg">
+  <meta name="description" content="Tank Defenders (坦克防卫队 / 坦克防衛隊 / タンクディフェンダーズ / 탱크 디펜더스) is a classic 4-way landscape arcade tank battle game for iPhone with 5 handcrafted worlds, 25 stages, 6 tactical power-ups, Metal 60 FPS graphics, and offline 2-player Bluetooth co-op with Friend Pass.">
+  <style>
+    :root { --bg: #f6f3eb; --card: #ffffff; --ink: #1a2130; --muted: #526075; --accent: #d97706; --accent-soft: #fef3c7; --border: #e5dec9; --code-bg: #f3ecd8; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0c121e; --card: #151e30; --ink: #f3f6fc; --muted: #a4b3ca; --accent: #fbbf24; --accent-soft: #2e2410; --border: #25334d; --code-bg: #1c2840; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 48px; height: 48px; border-radius: 12px; box-shadow: 0 4px 14px rgba(217, 119, 6, 0.30); }
+    .brand h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #1b1102; font-weight: 700; border-color: var(--accent); }
+    @media (prefers-color-scheme: light) {
+      .langs button.active { color: #ffffff; }
+    }
+    .hero { background: linear-gradient(135deg, #16243b 0%, #243b5c 52%, #7c3a11 100%); color: #fffaf0; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; border: 1px solid rgba(251, 191, 36, 0.30); }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.01em; }
+    .hero p { margin: 0 0 16px; color: rgba(255, 248, 232, 0.92); font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(251, 191, 36, 0.18); border: 1px solid rgba(251, 191, 36, 0.42); color: #fef3c7; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+    .feat span { font-size: 13px; color: var(--muted); }
+    .kv { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .kv tr { border-bottom: 1px solid var(--border); }
+    .kv tr:last-child { border-bottom: none; }
+    .kv th { text-align: left; padding: 9px 12px 9px 0; color: var(--ink); font-weight: 600; width: 34%; vertical-align: top; }
+    .kv td { padding: 9px 0; color: var(--muted); }
+    code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/tankdefenders/">
+        <img src="/tankdefenders/icon.jpg" alt="Tank Defenders">
+        <h1 id="brandTitle">Tank Defenders</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <h2>Tank Defenders — Classic Arcade Tank Defense Reborn</h2>
+        <p>Roll onto a 13×13 destructible Metal-rendered battlefield to defend your base against waves of enemy armor. Battle solo or link two nearby iPhones offline via Bluetooth for 2-player co-op across 5 themed worlds and 25 handcrafted stages — zero ads, zero tracking, zero subscriptions.</p>
+        <div class="pills">
+          <span class="pill">iOS 16+ · Landscape iPhone</span>
+          <span class="pill">5 Worlds · 25 Stages</span>
+          <span class="pill">Offline 2P Bluetooth Co-op</span>
+          <span class="pill">Friend Pass Included</span>
+          <span class="pill">60 FPS Metal Engine</span>
+          <span class="pill">Zero Ads · Offline Play</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>5 Themed Campaign Worlds</strong><span>Progress through Valley Outpost (free), Golden Oasis, Crimson Maple, Aurora Port, and Molten Foundry — 25 distinct tactical maps with custom terrain, walls, vehicles, and bases.</span></div>
+          <div class="feat"><strong>True 60 Hz Arcade Tactics</strong><span>Destructible directional brick walls, armored steel barriers, rivers, dense forest cover, and slippery ice lanes with 4 distinct enemy tank classes.</span></div>
+          <div class="feat"><strong>6 Classic Field Supplies</strong><span>Collect Star upgrades (up to 3 stars for steel-piercing rounds), Grenade, Helmet Shield, Shovel Base Fortification, Extra Tank, and Freeze Clock.</span></div>
+          <div class="feat"><strong>Offline 2P Bluetooth Co-op</strong><span>Create or join a 4-digit room with a nearby iPhone over Core Bluetooth — no Wi-Fi, cellular data, or account required.</span></div>
+          <div class="feat"><strong>Co-op Friend Pass</strong><span>When the Host owns the Full Campaign, any free Guest player can join and play all 25 stages together at no extra cost.</span></div>
+          <div class="feat"><strong>Fair One-Time Unlock</strong><span>Chapter 1 (5 stages) is completely free. Unlock Chapters 2–5 (20 more stages) forever with a single $1.99 non-consumable purchase with Family Sharing.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>FAQ &amp; Support</h3>
+        <ul>
+          <li><strong>How does Bluetooth 2P Co-op work?</strong> Turn on Bluetooth on two nearby iPhones and allow Bluetooth access. Player 1 selects a stage and taps <em>2P Co-op → Create Room</em>; Player 2 taps <em>2P Co-op → Join Room</em> and selects the 4-digit room code. No internet connection is needed.</li>
+          <li><strong>How do I restore my Full Campaign purchase?</strong> Open <em>Stages</em> or the <em>Pause</em> menu, tap <em>Unlock Full Game</em>, then tap <em>Restore Purchase</em>. Purchases are linked to your Apple Account and support Apple Family Sharing.</li>
+          <li><strong>No sound during gameplay?</strong> Tank Defenders respects your iPhone's physical Ring/Silent switch. Check that Silent Mode is off, media volume is up, and Sound/Music toggles are enabled in the Pause menu.</li>
+          <li><strong>Need help or want to report an issue?</strong> Email us with your iPhone model, iOS version, and details — we respond within 48 business hours.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>Operator &amp; Business Information</h3>
+        <table class="kv">
+          <tr><th>App Name</th><td>Tank Defenders</td></tr>
+          <tr><th>Supported Platforms</th><td>iOS 16.0+ (iPhone, Landscape)</td></tr>
+          <tr><th>Bundle Identifier</th><td><code>com.jasonxiang.tankdefenders</code></td></tr>
+          <tr><th>Developer / Operator</th><td>Jiqiang Xiang (Independent Apple Platform Developer)</td></tr>
+          <tr><th>Operating Address</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Pricing &amp; In-App Purchase</th><td>Free download (Chapter 1: 5 stages free for solo &amp; 2P co-op). Optional one-time Non-Consumable purchase (<code>Full Campaign (Chapters 2–5)</code>, US$1.99) unlocks Chapters 2–5 (20 stages), free chapter select, and Friend Pass hosting. No ads, no subscriptions.</td></tr>
+          <tr><th>Support Response</th><td>Email inquiries answered within 48 business hours.</td></tr>
+          <tr><th>Privacy Policy</th><td><a href="/tankdefenders/privacy/">Read Full Privacy Policy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>坦克防卫队 — 经典横屏坦克保卫战全面重塑</h2>
+        <p>在 Metal 原生 60 FPS 渲染的 13×13 可破坏战场上坚守基地！畅玩五大主题大章、25 个精巧战术关卡，支持单人闯关与近距离蓝牙双人免流量联机合作——无广告、无追踪、无订阅。</p>
+        <div class="pills">
+          <span class="pill">iOS 16+ · iPhone 横屏</span>
+          <span class="pill">五大章节 · 25 关卡</span>
+          <span class="pill">蓝牙双人免网联机</span>
+          <span class="pill">好友通行证免费蹭玩</span>
+          <span class="pill">60 FPS Metal 引擎</span>
+          <span class="pill">零广告 · 离线畅玩</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心特色</h3>
+        <div class="grid">
+          <div class="feat"><strong>五大主题大章（25 关）</strong><span>依次征战河谷哨站（免费）、金沙水庭、丹枫水巷、极光雪港与熔岩铸城，每章拥有独立场景、载具涂装、补给图标与专属基地。</span></div>
+          <div class="feat"><strong>经典 60 Hz 街机战术</strong><span>方向逐层破坏红砖墙、三星可破钢墙、水面隔岸对射、密林伏击与冰面滑行，迎战普通、快速、火力、装甲四类敌军。</span></div>
+          <div class="feat"><strong>六大经典战场补给</strong><span>击毁闪红敌车掉落星星（最高三星破钢弹）、手榴弹全屏清场、头盔护盾、铁锹加固基地钢墙、额外生命坦克与时钟冻结敌军。</span></div>
+          <div class="feat"><strong>近距离蓝牙双人合作</strong><span>两台 iPhone 打开蓝牙即可创建/加入四位房号房间，无需 Wi-Fi、无需移动数据、无需注册登录。</span></div>
+          <div class="feat"><strong>双人好友通行证</strong><span>只要房主拥有完整战役，免费版好友加入房间即可零门槛免费共玩全部 25 个关卡。</span></div>
+          <div class="feat"><strong>良心一次买断无广告</strong><span>第一章（5 关）永久免费；一次性买断 $1.99 解锁第 2–5 章全部 20 关与自由选关，支持 Apple 家人共享，无任何广告或订阅。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>常见问题与支持</h3>
+        <ul>
+          <li><strong>如何开启蓝牙双人联机？</strong> 确保两台靠近的 iPhone 均已打开蓝牙并授予权限。房主点击「蓝牙双人 → 创建房间」，另一台设备点击「加入房间」并选择四位房号即可开战，全程不消耗流量。</li>
+          <li><strong>更换设备后如何恢复已购买的完整战役？</strong> 进入「选择关卡」或暂停菜单，点击「解锁完整战役」，再点击「恢复购买」即可通过 Apple 账户免费恢复，并支持家人共享。</li>
+          <li><strong>游戏时听不到声音？</strong> 本游戏遵循 iPhone 机身静音键设置。请检查手机未处于静音模式、媒体音量已调大，并在暂停菜单中确认「音效」与「音乐」开关已开启。</li>
+          <li><strong>需要帮助或反馈问题？</strong> 请发送邮件并附上您的 iPhone 型号、iOS 版本与问题说明，我们将在 48 个工作小时内回复。</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>运营主体与经营信息</h3>
+        <table class="kv">
+          <tr><th>应用名称</th><td>坦克防卫队（Tank Defenders）</td></tr>
+          <tr><th>支持平台</th><td>iOS 16.0 及以上（iPhone 横屏）</td></tr>
+          <tr><th>套装 ID</th><td><code>com.jasonxiang.tankdefenders</code></td></tr>
+          <tr><th>开发者 / 运营主体</th><td>项继强（Jiqiang Xiang · 个人独立开发者）</td></tr>
+          <tr><th>经营地址</th><td>中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋（邮编 130012）</td></tr>
+          <tr><th>支持邮箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>收费与内购模式</th><td>免费下载体验第一章（5 关，含单人与蓝牙双人）；提供一次性非消耗型内购「完整战役（第 2–5 章）」（US$1.99）永久解锁全部 25 关与好友通行证建房。无广告、无自动续费订阅。</td></tr>
+          <tr><th>客服响应</th><td>邮件咨询 48 个工作小时内回复。</td></tr>
+          <tr><th>隐私政策</th><td><a href="/tankdefenders/privacy/">查看完整隐私政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>坦克防衛隊 — 經典橫向街機坦克保衛戰</h2>
+        <p>在 Metal 原生 60 FPS 打造的 13×13 可破壞戰場上守護基地！暢玩五大主題章節、25 個戰術關卡，支援單人闖關與近距離藍牙雙人離線合作——無廣告、無追蹤、無訂閱。</p>
+        <div class="pills">
+          <span class="pill">iOS 16+ · iPhone 橫向</span>
+          <span class="pill">五大章節 · 25 關卡</span>
+          <span class="pill">藍牙雙人離線合作</span>
+          <span class="pill">好友通行證免費同樂</span>
+          <span class="pill">60 FPS Metal 引擎</span>
+          <span class="pill">零廣告 · 離線暢玩</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心特色</h3>
+        <div class="grid">
+          <div class="feat"><strong>五大主題戰場（25 關）</strong><span>依序挑戰河谷哨站（免費）、金沙水庭、丹楓水巷、極光雪港與熔岩鑄城，每章皆有獨立地形美術、戰車與補給圖集。</span></div>
+          <div class="feat"><strong>60 Hz 經典街機手感</strong><span>紅磚牆依彈道方向逐層破損、三星鋼牆穿甲、隔水對射、密林掩護與冰面滑行，迎戰四大敵軍車型。</span></div>
+          <div class="feat"><strong>六大經典戰場補給</strong><span>星星火力升級、手榴彈清場、頭盔護盾、鐵鍬基地鋼牆強化、額外生命戰車與時鐘凍結敵軍。</span></div>
+          <div class="feat"><strong>藍牙雙人免網聯機</strong><span>兩台 iPhone 透過 Core Bluetooth 直連建立四位數房號開戰，無須 Wi-Fi、行動網路或帳號登入，且房主買斷後好友即可免費加入全部關卡。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>營運資訊與客服</h3>
+        <table class="kv">
+          <tr><th>App 名稱</th><td>坦克防衛隊（Tank Defenders）</td></tr>
+          <tr><th>支援平台</th><td>iOS 16.0 以上（iPhone 橫向）</td></tr>
+          <tr><th>套裝 ID</th><td><code>com.jasonxiang.tankdefenders</code></td></tr>
+          <tr><th>開發與營運者</th><td>Jiqiang Xiang（獨立開發者）</td></tr>
+          <tr><th>地址</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>客服信箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48 小時內回覆）</td></tr>
+          <tr><th>收費方式</th><td>免費下載（第一章 5 關免費）；提供一次性買斷內購「完整戰役（第 2–5 章）」（US$1.99）解鎖全部 25 關與家人共享，無廣告、無訂閱。</td></tr>
+          <tr><th>隱私權政策</th><td><a href="/tankdefenders/privacy/">檢視隱私權政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>タンクディフェンダーズ — 60 FPS レトロ戦車防衛アクション</h2>
+        <p>Metal 描画による 13×13 の破壊可能な戦場で基地を守り抜け！5つの個性豊かなワールド・全25ステージを収録。ソロプレイはもちろん、近くの iPhone と Bluetooth でオフライン2人協力プレイが可能。広告・トラッキング・サブスクは一切ありません。</p>
+        <div class="pills">
+          <span class="pill">iOS 16+ · iPhone 横画面</span>
+          <span class="pill">5ワールド · 全25ステージ</span>
+          <span class="pill">オフライン Bluetooth 2人協力</span>
+          <span class="pill">フレンドパス対応</span>
+          <span class="pill">60 FPS Metal エンジン</span>
+          <span class="pill">広告ゼロ · 買い切り</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>主な特徴</h3>
+        <div class="grid">
+          <div class="feat"><strong>5つのテーマワールド（全25面）</strong><span>第1章「河谷の哨所」（無料）から、オアシス、紅葉の水路、オーロラ雪港、溶岩鋳造城まで、章ごとに戦場・戦車・補給アイコンが一新されます。</span></div>
+          <div class="feat"><strong>本格 60 Hz アーケード戦術</strong><span>弾道方向に応じて崩れるレンガ壁、★3強化で破壊可能な鋼鉄壁、水上射撃、森林の遮蔽、氷のスリップ地形を駆使して4種の敵戦車を撃破。</span></div>
+          <div class="feat"><strong>6種の戦場パワーアップ</strong><span>スター強化、グレネード一掃、ヘルメット無敵シールド、シャベル鋼鉄基地防御、1UPタンク、敵停止クロックが登場。</span></div>
+          <div class="feat"><strong>Bluetooth 2人協力＆フレンドパス</strong><span>Wi-Fi もモバイル通信も不要で近くの iPhone と直結対戦協力。ホストが全チャプター解放済みなら、無料ゲストも全25面を一緒に遊べます。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>運営情報・サポート</h3>
+        <table class="kv">
+          <tr><th>アプリ名</th><td>タンクディフェンダーズ（Tank Defenders）</td></tr>
+          <tr><th>対応OS</th><td>iOS 16.0 以降（iPhone 横画面専用）</td></tr>
+          <tr><th>バンドルID</th><td><code>com.jasonxiang.tankdefenders</code></td></tr>
+          <tr><th>開発・運営者</th><td>Jiqiang Xiang（個人開発者）</td></tr>
+          <tr><th>所在地</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>サポート窓口</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48営業時間以内に返信）</td></tr>
+          <tr><th>料金体系</th><td>基本無料（第1章・全5ステージ無料）。アプリ内買い切り「全チャプター解放（第2〜5章）」（US$1.99）で全25ステージを永久解放（ファミリー共有対応・広告なし・サブスクなし）。</td></tr>
+          <tr><th>プライバシーポリシー</th><td><a href="/tankdefenders/privacy/">プライバシーポリシーを読む</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>탱크 디펜더스 — 60 FPS 클래식 아케이드 탱크 디펜스</h2>
+        <p>Metal 엔진으로 구현된 13×13 파괴 가능 전장에서 기지를 사수하세요! 5개 테마 월드와 25개 전략 스테이지를 혼자서, 또는 근처의 iPhone과 오프라인 블루투스 2인 협동으로 즐길 수 있습니다. 광고·추적·구독이 전혀 없습니다.</p>
+        <div class="pills">
+          <span class="pill">iOS 16+ · iPhone 가로 모드</span>
+          <span class="pill">5개 월드 · 25개 스테이지</span>
+          <span class="pill">오프라인 블루투스 2인 협동</span>
+          <span class="pill">프렌드 패스 무료 참여</span>
+          <span class="pill">60 FPS Metal 그래픽</span>
+          <span class="pill">광고 없음 · 1회 구매</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>주요 기능</h3>
+        <div class="grid">
+          <div class="feat"><strong>5개 테마 캠페인 (25 스테이지)</strong><span>무료로 제공되는 챕터 1(계곡 초소)부터 황금 오아시스, 단풍 수로, 오로라 설항, 용암 주조성까지 챕터별 맞춤 전장과 전차 테마를 제공합니다.</span></div>
+          <div class="feat"><strong>정통 60 Hz 아케이드 전술</strong><span>피격 방향별로 부서지는 벽돌, 3성 화력으로 파괴하는 강철벽, 강물 너머 사격, 숲 은폐, 빙판 슬라이딩과 4종 적 탱크 AI를 구현했습니다.</span></div>
+          <div class="feat"><strong>6종 클래식 전장 보급품</strong><span>스타 업그레이드, 수류탄 전체 격파, 헬멧 보호막, 삽 기지 강철 보강, 추가 목숨 탱크, 적 정지 시계를 획득하세요.</span></div>
+          <div class="feat"><strong>블루투스 2인 협동 &amp; 프렌드 패스</strong><span>Wi-Fi나 인터넷 없이 근처 iPhone과 즉시 연결되며, 호스트가 전체 캠페인을 보유하면 무료 게스트도 모든 25개 스테이지를 함께 플레이할 수 있습니다.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>운영자 및 고객 지원 안내</h3>
+        <table class="kv">
+          <tr><th>앱 이름</th><td>탱크 디펜더스 (Tank Defenders)</td></tr>
+          <tr><th>지원 플랫폼</th><td>iOS 16.0 이상 (iPhone 가로 전용)</td></tr>
+          <tr><th>번들 ID</th><td><code>com.jasonxiang.tankdefenders</code></td></tr>
+          <tr><th>개발 및 운영자</th><td>Jiqiang Xiang (개인 개발자)</td></tr>
+          <tr><th>소재지</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>고객 지원 이메일</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> (48시간 내 회신)</td></tr>
+          <tr><th>요금 정책</th><td>무료 다운로드(챕터 1·5개 스테이지 무료). 1회성 비소모품 인앱 결제 '전체 캠페인 (챕터 2–5)'(US$1.99)으로 전체 25개 스테이지 영구 해제(가족 공유 지원 · 광고 없음 · 정기 구독 없음).</td></tr>
+          <tr><th>개인정보 처리방침</th><td><a href="/tankdefenders/privacy/">개인정보 처리방침 보기</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <footer>© 2026 Tank Defenders (Jiqiang Xiang) · <a href="/tankdefenders/privacy/">Privacy Policy</a> · <a href="/">All Apps</a></footer>
+  </div>
+
+  <script>
+    const titles = { en: "Tank Defenders", "zh-Hans": "坦克防卫队", "zh-Hant": "坦克防衛隊", ja: "タンクディフェンダーズ", ko: "탱크 디펜더스" };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || "Tank Defenders";
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
