@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TapSound: Retro Voice Recorder — Support &amp; Operator Information</title>
+  <link rel="icon" href="/tapsound/icon.jpg">
+  <link rel="apple-touch-icon" href="/tapsound/icon.jpg">
+  <meta name="description" content="TapSound: Retro Voice Recorder is an offline-first iOS voice recorder and creative audio memo studio featuring one-tap Control Center recording (iOS 18+), Dynamic Island Live Activity controls, 20 live Pro Audio &amp; Voice Changer FX presets, Fun Memo timestamped bookmarks, lossless WAV export, and animated waveform video cards.">
+  <style>
+    :root { --bg: #fffdf6; --card: #ffffff; --ink: #191923; --muted: #535468; --accent: #ff5a4f; --accent-2: #6c47ff; --accent-soft: #fff2a6; --border: #e7e1d1; --code-bg: #f6f1e3; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #11121a; --card: #1a1c28; --ink: #f7f7fb; --muted: #b0b3c7; --accent: #ff6f61; --accent-2: #8c70ff; --accent-soft: #312c14; --border: #2b2e42; --code-bg: #232638; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 50px; height: 50px; border-radius: 13px; border: 2px solid var(--ink); box-shadow: 3px 3px 0 rgba(25, 25, 35, 0.2); }
+    .brand h1 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #ffffff; font-weight: 700; border-color: var(--accent); }
+    .hero { background: linear-gradient(135deg, #211d3a 0%, #5b3df5 55%, #ff5a4f 100%); color: #ffffff; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; border: 2px solid rgba(255, 232, 117, 0.35); }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.01em; }
+    .hero p { margin: 0 0 16px; color: rgba(255, 255, 255, 0.93); font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(255, 242, 166, 0.18); border: 1px solid rgba(255, 242, 166, 0.45); color: #fff6bf; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+    .feat span { font-size: 13px; color: var(--muted); }
+    .kv { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .kv tr { border-bottom: 1px solid var(--border); }
+    .kv tr:last-child { border-bottom: none; }
+    .kv th { text-align: left; padding: 9px 12px 9px 0; color: var(--ink); font-weight: 600; width: 34%; vertical-align: top; }
+    .kv td { padding: 9px 0; color: var(--muted); }
+    code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/tapsound/">
+        <img src="/tapsound/icon.jpg" alt="TapSound">
+        <h1 id="brandTitle">TapSound: Retro Voice Recorder</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+        <button data-set="it">Italiano</button>
+        <button data-set="fr">Français</button>
+        <button data-set="de">Deutsch</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <h2>TapSound — One-Tap Retro Pop Voice Recorder &amp; Audio Studio</h2>
+        <p>Capture voice memos, meetings, lectures, and song hooks in one tap — straight from iOS Control Center, Dynamic Island, Lock Screen, AssistiveTouch, or Siri Shortcuts. All recordings stay 100% private on your iPhone with zero cloud uploads and zero tracking.</p>
+        <div class="pills">
+          <span class="pill">iOS 18+ Control Center Icon</span>
+          <span class="pill">Dynamic Island Live Controls</span>
+          <span class="pill">20 Pro Audio &amp; Voice FX</span>
+          <span class="pill">Fun Memo Bookmarks</span>
+          <span class="pill">Lossless 48 kHz WAV</span>
+          <span class="pill">100% Offline &amp; Private</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>Instant Control Center Recording</strong><span>Add TapSound Record and TapSound Fun Memo controls directly to iOS 18+ Control Center, or trigger via AssistiveTouch, Back Tap, Action Button, and Siri.</span></div>
+          <div class="feat"><strong>Dynamic Island &amp; Background Audio</strong><span>Keep recording reliably in the background with smart call-interruption protection, plus live Pause, Resume, and Stop buttons on Dynamic Island and the Lock Screen.</span></div>
+          <div class="feat"><strong>20 Pro Audio &amp; Voice Changer FX</strong><span>Preview and transform clips in real time — Podcast Studio, Vocal Clarity, FM Broadcast, Cinema Narrator, Studio Vocal, Intimate ASMR, Deep Male, Bright Female, Slowed Reverb, 80s Cassette &amp; more.</span></div>
+          <div class="feat"><strong>Fun Memo &amp; Timestamp Bookmarks</strong><span>Drop colorful mood stickers, quick notes, and timestamped markers while recording or listening so you can jump straight to key moments.</span></div>
+          <div class="feat"><strong>Non-Destructive Audio Trimmer</strong><span>Trim recordings cleanly without overwriting the original audio file, with live multicolor 25-bar Retro Pop waveform visualization.</span></div>
+          <div class="feat"><strong>Clean M4A, Lossless WAV &amp; MP4 Cards</strong><span>Export crisp M4A audio, Studio HD 256k AAC, Lossless 48 kHz WAV, or animated Retro Pop waveform MP4 video cards for social sharing.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>FAQ &amp; Support</h3>
+        <ul>
+          <li><strong>How do I add TapSound to Control Center (iOS 18+)?</strong> Swipe down from the top-right corner to open Control Center, tap <em>+</em> in the top-left, tap <em>Add a Control</em>, search <em>TapSound</em>, and add <em>TapSound Record</em> or <em>TapSound Fun Memo</em>.</li>
+          <li><strong>How do I use AssistiveTouch, Back Tap, or Siri?</strong> Open the in-app Quick Access Guide (top-left icon on the Record tab or in Settings) for step-by-step instructions to bind TapSound Shortcuts.</li>
+          <li><strong>How do I manage or restore TapSound Pro?</strong> Open <em>Settings</em> inside TapSound and tap <em>Restore Purchases</em> or <em>Manage Subscription</em>. Subscriptions are billed and managed directly through your Apple Account.</li>
+          <li><strong>Where are my recordings stored?</strong> 100% locally on your iPhone inside the app sandbox and shared App Group container. Nothing is uploaded to external servers.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>Operator &amp; Business Information</h3>
+        <table class="kv">
+          <tr><th>App Name</th><td>TapSound: Retro Voice Recorder</td></tr>
+          <tr><th>Supported Platforms</th><td>iOS 17.0+ (Control Center widgets require iOS 18.0+)</td></tr>
+          <tr><th>Bundle Identifier</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>Developer / Operator</th><td>Jiqiang Xiang (Independent Apple Platform Developer)</td></tr>
+          <tr><th>Operating Address</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Pricing &amp; Subscription</th><td>Free download with unlimited standard AAC recording, pause/resume, Fun Memos, starter Pro Audio &amp; Voice FX, live fine-tuning, trimming, and clean M4A/MP4 exports. Optional <strong>TapSound Pro Monthly</strong> auto-renewable subscription (<code>com.jasonxiang.tapsound.pro.monthly</code>, US$2.99/month) unlocks all 20 Pro Audio &amp; Voice FX presets plus HD 256k AAC and Lossless 48 kHz WAV recording &amp; export.</td></tr>
+          <tr><th>Terms of Use</th><td><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a></td></tr>
+          <tr><th>Privacy Policy</th><td><a href="/tapsound/privacy/">Read Full Privacy Policy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>TapSound — 下拉控制中心一键开录的复古波普录音机</h2>
+        <p>随时捕捉灵感、会议重点、课堂笔记与旋律片段！支持 iOS 18+ 下拉控制中心图标、灵动岛与锁屏实时控制、20 款专业音频与趣味变声特效、时间戳备忘及动态波形视频分享卡——全部音频 100% 离线保存在本机，零追踪零上传。</p>
+        <div class="pills">
+          <span class="pill">iOS 18+ 控制中心一键录</span>
+          <span class="pill">灵动岛 &amp; 锁屏实时控制</span>
+          <span class="pill">20 款专业音频与变声</span>
+          <span class="pill">趣味时间戳备忘</span>
+          <span class="pill">无损 48kHz WAV</span>
+          <span class="pill">100% 本地离线隐私</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能亮点</h3>
+        <div class="grid">
+          <div class="feat"><strong>随时随地一键开录</strong><span>支持添加到 iOS 18+ 下拉控制中心快捷按钮，也可绑定辅助触控（小白点）、轻点背面、操作按钮与 Siri 快捷指令。</span></div>
+          <div class="feat"><strong>灵动岛与后台稳定录音</strong><span>支持后台持续录音与来电中断自动暂停保护，在灵动岛和锁屏界面即可直接暂停、继续或停止保存。</span></div>
+          <div class="feat"><strong>20 款专业音频与变声工作室</strong><span>实时试听并保存播客录音室、人声降噪增强、电台主播、影视旁白、录音棚人声、近场耳语、醇厚男声、清甜女声、慢放氛围、80 年代磁带等 20 款特效，支持音调/语速/明暗/混响实时微调。</span></div>
+          <div class="feat"><strong>趣味备忘录 (Fun Memo)</strong><span>录音或回放时随时贴上心情贴纸与时间戳书签，复听一秒直达会议重点与灵感瞬间。</span></div>
+          <div class="feat"><strong>无损裁剪 &amp; 彩色波普波形</strong><span>25 柱实时动态彩色波形，支持非破坏性音频裁剪，绝不覆盖原始录音文件。</span></div>
+          <div class="feat"><strong>多格式纯净导出</strong><span>支持导出标准 M4A、高清 256k AAC、无损 48 kHz WAV，以及高颜值动态波普波形视频卡（MP4）。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>常见问题与支持</h3>
+        <ul>
+          <li><strong>如何添加到下拉控制中心（iOS 18+）？</strong> 从屏幕右上角下拉打开控制中心，点击左上角「+」→「添加控制」，搜索 <em>TapSound</em> 即可添加「一键录音」或「趣味备忘」图标。</li>
+          <li><strong>如何恢复购买或管理 TapSound Pro 月卡订阅？</strong> 在 App 内「设置」页点击「恢复购买」或「管理订阅」，所有订阅均由 Apple 账户安全扣费与随时取消。</li>
+          <li><strong>录音文件会上传到云端吗？</strong> 不会。所有录音、备忘录与导出文件均 100% 存储在你的 iPhone 本地，不追踪、不上传任何个人数据。</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>运营主体与经营信息</h3>
+        <table class="kv">
+          <tr><th>应用名称</th><td>TapSound - 录音机与语音备忘录</td></tr>
+          <tr><th>支持平台</th><td>iOS 17.0 及以上（控制中心快捷图标需 iOS 18.0+）</td></tr>
+          <tr><th>套装 ID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>开发者 / 运营主体</th><td>项继强（Jiqiang Xiang · 个人独立开发者）</td></tr>
+          <tr><th>经营地址</th><td>中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋（邮编 130012）</td></tr>
+          <tr><th>支持邮箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48 个工作小时内回复）</td></tr>
+          <tr><th>收费与订阅模式</th><td>免费下载体验不限时标准音质录音、暂停/继续、趣味备忘、基础专业音频与变声、实时微调、裁剪及纯净 M4A/MP4 导出。可选 <strong>TapSound Pro 按月自动续期订阅</strong>（<code>com.jasonxiang.tapsound.pro.monthly</code>，US$2.99/月）解锁全部 20 款专业音频与变声特效及高清 256k AAC / 无损 48kHz WAV 录制与导出。</td></tr>
+          <tr><th>使用条款</th><td><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 标准最终用户许可协议 (EULA)</a></td></tr>
+          <tr><th>隐私政策</th><td><a href="/tapsound/privacy/">查看完整隐私政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>TapSound — 下拉控制中心一鍵快錄的復古波普錄音機</h2>
+        <p>支援 iOS 18+ 下拉控制中心圖示、動態島與鎖定畫面即時控制、20 款專業音訊與趣味變聲特效、時間戳備忘錄及動態波形分享影片——所有錄音 100% 離線儲存於本機，零追蹤零上傳。</p>
+        <div class="pills">
+          <span class="pill">iOS 18+ 控制中心一鍵錄</span>
+          <span class="pill">動態島即時暫停/繼續</span>
+          <span class="pill">20 款專業音訊與變聲</span>
+          <span class="pill">無損 48kHz WAV</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>營運資訊與客服</h3>
+        <table class="kv">
+          <tr><th>App 名稱</th><td>TapSound - 錄音機與語音備忘錄</td></tr>
+          <tr><th>套裝 ID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>開發與營運者</th><td>Jiqiang Xiang（個人獨立開發者）</td></tr>
+          <tr><th>地址</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>客服信箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48 小時內回覆）</td></tr>
+          <tr><th>收費方式</th><td>免費下載提供不限時標準音質錄音、備忘、基礎變聲、裁剪與純淨匯出；可選 TapSound Pro 月訂閱（US$2.99/月）解鎖全部 20 款專業音訊與變聲特效及無損 48kHz WAV。</td></tr>
+          <tr><th>隱私權政策</th><td><a href="/tapsound/privacy/">檢視隱私權政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>TapSound — ワンタップ録音＆レトロポップ音声スタジオ</h2>
+        <p>iOS 18+ コントロールセンターや Dynamic Island から瞬時に録音開始。20種類のリアルタイムプロ音声・変声エフェクト、タイムスタンプ付きファンメモ、ロスレス 48kHz WAV 書き出しに対応。録音データはすべて端末内にのみ保存されます。</p>
+        <div class="pills">
+          <span class="pill">コントロールセンター対応</span>
+          <span class="pill">Dynamic Island 操作</span>
+          <span class="pill">20種の音声・変声FX</span>
+          <span class="pill">100% オフライン保存</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>運営情報・サポート</h3>
+        <table class="kv">
+          <tr><th>アプリ名</th><td>TapSound - レトロ音声レコーダー</td></tr>
+          <tr><th>バンドルID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>開発・運営者</th><td>Jiqiang Xiang（個人開発者）</td></tr>
+          <tr><th>所在地</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>サポート窓口</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a>（48営業時間以内に返信）</td></tr>
+          <tr><th>料金体系</th><td>基本無料（無制限の標準録音・トリム・基本エフェクト・クリーン書き出し）。TapSound Pro 月額プラン（US$2.99/月）で全20種のプロ音声・変声FXとロスレス 48kHz WAV を解放。</td></tr>
+          <tr><th>プライバシーポリシー</th><td><a href="/tapsound/privacy/">プライバシーポリシーを読む</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>TapSound — 원탭 제어 센터 레트로 음성 녹음기 &amp; 보이스 스튜디오</h2>
+        <p>iOS 18+ 제어 센터와 Dynamic Island에서 즉시 녹음을 시작하세요. 20가지 실시간 프로 오디오·보이스 체인저 FX, 타임스탬프 펀 메모, 무손실 48kHz WAV 내보내기를 지원하며 모든 파일은 기기 로컬에만 안전하게 저장됩니다.</p>
+        <div class="pills">
+          <span class="pill">제어 센터 원탭 녹음</span>
+          <span class="pill">Dynamic Island 실시간 제어</span>
+          <span class="pill">20종 프로 보이스 FX</span>
+          <span class="pill">100% 오프라인 개인정보 보호</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>운영자 및 고객 지원 안내</h3>
+        <table class="kv">
+          <tr><th>앱 이름</th><td>TapSound - 레트로 음성 녹음기</td></tr>
+          <tr><th>번들 ID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>개발 및 운영자</th><td>Jiqiang Xiang (개인 개발자)</td></tr>
+          <tr><th>소재지</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>고객 지원 이메일</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a> (48시간 내 회신)</td></tr>
+          <tr><th>요금 정책</th><td>무료 버전에서 무제한 표준 녹음·자르기·기본 변조·깔끔한 내보내기 지원. TapSound Pro 월간 구독(US$2.99/월)으로 20가지 프로 오디오·보이스 FX 및 무손실 48kHz WAV 잠금 해제.</td></tr>
+          <tr><th>개인정보 처리방침</th><td><a href="/tapsound/privacy/">개인정보 처리방침 보기</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- ITALIAN -->
+    <div data-lang="it">
+      <section class="hero">
+        <h2>TapSound — Registratore Vocale Retro Pop e Studio FX</h2>
+        <p>Registra memo vocali con un tocco dal Centro di Controllo iOS 18+ e gestisci la registrazione in background da Dynamic Island. Include 20 effetti vocali live, segnalibri Memo Fun ed esportazione WAV 48 kHz lossless, 100% offline sul tuo iPhone.</p>
+        <div class="pills">
+          <span class="pill">Centro di Controllo iOS 18+</span>
+          <span class="pill">Dynamic Island</span>
+          <span class="pill">20 Effetti Voce Pro</span>
+          <span class="pill">100% Offline e Privato</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Informazioni Operatore e Supporto</h3>
+        <table class="kv">
+          <tr><th>Nome app</th><td>TapSound - Registratore Vocale</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>Sviluppatore / Operatore</th><td>Jiqiang Xiang (Independent Developer)</td></tr>
+          <tr><th>Indirizzo</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Email di supporto</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Prezzi e Abbonamento</th><td>Download gratuito con registrazioni AAC illimitate ed esportazioni pulite. Abbonamento mensile opzionale TapSound Pro (US$2,99/mese) per tutti i 20 effetti audio pro e WAV 48 kHz lossless.</td></tr>
+          <tr><th>Privacy</th><td><a href="/tapsound/privacy/">Informativa sulla Privacy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- FRENCH -->
+    <div data-lang="fr">
+      <section class="hero">
+        <h2>TapSound — Enregistreur Vocal Retro Pop &amp; Studio Audio</h2>
+        <p>Enregistrez en un geste depuis le Centre de contrôle iOS 18+ et pilotez vos enregistrements depuis Dynamic Island. Profitez de 20 effets vocaux en direct, des Mémos Fun horodatés et de l'export WAV 48 kHz sans perte — 100 % hors ligne sur votre iPhone.</p>
+        <div class="pills">
+          <span class="pill">Centre de contrôle iOS 18+</span>
+          <span class="pill">Dynamic Island</span>
+          <span class="pill">20 Effets Audio &amp; Voix</span>
+          <span class="pill">100 % Local et Privé</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Support &amp; Informations Opérateur</h3>
+        <table class="kv">
+          <tr><th>Nom de l'app</th><td>TapSound - Enregistreur Vocal</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>Développeur / Opérateur</th><td>Jiqiang Xiang (Développeur indépendant)</td></tr>
+          <tr><th>Adresse</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Email d'assistance</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Tarification</th><td>Gratuit avec enregistrements AAC illimités et exports propres. Abonnement mensuel facultatif TapSound Pro (2,99 $US/mois) débloquant les 20 effets pro et le WAV 48 kHz sans perte.</td></tr>
+          <tr><th>Confidentialité</th><td><a href="/tapsound/privacy/">Politique de confidentialité</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- GERMAN -->
+    <div data-lang="de">
+      <section class="hero">
+        <h2>TapSound — Retro-Pop Sprachrekorder &amp; Stimm-Studio</h2>
+        <p>Starte Sprachaufnahmen mit einem Tipp direkt im iOS 18+ Kontrollzentrum und steuere Hintergrundaufnahmen über Dynamic Island. Mit 20 Live-Audio- &amp; Stimm-FX, Fun-Memo-Zeitstempeln und verlustfreiem 48-kHz-WAV-Export — 100 % lokal auf deinem iPhone.</p>
+        <div class="pills">
+          <span class="pill">iOS 18+ Kontrollzentrum</span>
+          <span class="pill">Dynamic Island Live-Steuerung</span>
+          <span class="pill">20 Pro-Audio- &amp; Stimm-FX</span>
+          <span class="pill">100 % Offline &amp; Privat</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Support &amp; Anbieterinformationen</h3>
+        <table class="kv">
+          <tr><th>App-Name</th><td>TapSound - Sprachrekorder</td></tr>
+          <tr><th>Bundle-ID</th><td><code>com.jasonxiang.tapsound</code></td></tr>
+          <tr><th>Entwickler / Anbieter</th><td>Jiqiang Xiang (Unabhängiger Entwickler)</td></tr>
+          <tr><th>Anschrift</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support-E-Mail</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Preise &amp; Abo</th><td>Kostenloser Download mit unbegrenzten Standard-Aufnahmen und sauberen Exporten. Optionales TapSound Pro Monatsabo (2,99 US$/Monat) für alle 20 Pro-Effekte sowie 256k AAC &amp; verlustfreies 48-kHz-WAV.</td></tr>
+          <tr><th>Datenschutz</th><td><a href="/tapsound/privacy/">Datenschutzerklärung lesen</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <footer>© 2027 TapSound (Jiqiang Xiang) · <a href="/tapsound/privacy/">Privacy Policy</a> · <a href="/">All Apps</a></footer>
+  </div>
+
+  <script>
+    const titles = {
+      en: "TapSound: Retro Voice Recorder",
+      "zh-Hans": "TapSound - 录音机与语音备忘录",
+      "zh-Hant": "TapSound - 錄音機與語音備忘錄",
+      ja: "TapSound - レトロ音声レコーダー",
+      ko: "TapSound - 레트로 음성 녹음기",
+      it: "TapSound - Registratore Vocale",
+      fr: "TapSound - Enregistreur Vocal",
+      de: "TapSound - Sprachrekorder"
+    };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || titles.en;
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko'
+      : nav.startsWith('it') ? 'it'
+      : nav.startsWith('fr') ? 'fr'
+      : nav.startsWith('de') ? 'de' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
