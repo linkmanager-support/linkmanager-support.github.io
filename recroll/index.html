@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RecRoll: Screen Recorder &amp; GIF — Support &amp; Operator Information</title>
+  <link rel="icon" href="/recroll/icon.jpg">
+  <link rel="apple-touch-icon" href="/recroll/icon.jpg">
+  <meta name="description" content="RecRoll: Screen Recorder &amp; GIF is an offline-first iOS screen recorder and video toolkit featuring one-tap Control Center &amp; ReplayKit recording, Dynamic Island Live Activity timer, FaceCam PiP reactions, Quick Video Trimmer, Video to GIF Maker, Compressor, and Audio Extractor.">
+  <style>
+    :root { --bg: #fffdf6; --card: #ffffff; --ink: #17171c; --muted: #535468; --accent: #ff4757; --accent-2: #ffe53b; --mint: #36e5b8; --border: #e7e1d1; --code-bg: #f6f1e3; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #11121a; --card: #1a1c28; --ink: #f7f7fb; --muted: #b0b3c7; --accent: #ff5c6c; --accent-2: #f4d32d; --mint: #2fd0a6; --border: #2b2e42; --code-bg: #232638; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "PingFang TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .brand img { width: 50px; height: 50px; border-radius: 13px; border: 2px solid var(--ink); box-shadow: 3px 3px 0 rgba(23, 23, 28, 0.22); }
+    .brand h1 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .langs button { border: 1px solid var(--border); background: var(--card); color: var(--ink); padding: 5px 11px; border-radius: 999px; font-size: 13px; cursor: pointer; }
+    .langs button.active { background: var(--accent); color: #ffffff; font-weight: 700; border-color: var(--accent); }
+    .hero { background: linear-gradient(135deg, #1b1d2b 0%, #ff4757 58%, #ffb82e 100%); color: #ffffff; border-radius: 22px; padding: 28px 24px; margin-bottom: 20px; border: 2px solid rgba(255, 229, 59, 0.45); }
+    .hero h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.01em; }
+    .hero p { margin: 0 0 16px; color: rgba(255, 255, 255, 0.94); font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { background: rgba(255, 242, 166, 0.2); border: 1px solid rgba(255, 242, 166, 0.5); color: #fff8c9; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 16px; }
+    .card h3 { margin: 0 0 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .feat { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .feat strong { display: block; font-size: 15px; margin-bottom: 4px; color: var(--ink); }
+    .feat span { font-size: 13px; color: var(--muted); }
+    .kv { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .kv tr { border-bottom: 1px solid var(--border); }
+    .kv tr:last-child { border-bottom: none; }
+    .kv th { text-align: left; padding: 9px 12px 9px 0; color: var(--ink); font-weight: 600; width: 34%; vertical-align: top; }
+    .kv td { padding: 9px 0; color: var(--muted); }
+    code { background: var(--code-bg); padding: 1px 6px; border-radius: 5px; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    footer { text-align: center; font-size: 13px; color: var(--muted); margin-top: 28px; }
+    [data-lang] { display: none; }
+    [data-lang].show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/recroll/">
+        <img src="/recroll/icon.jpg" alt="RecRoll">
+        <h1 id="brandTitle">RecRoll: Screen Recorder &amp; GIF</h1>
+      </a>
+      <div class="langs" id="langBar">
+        <button data-set="en">English</button>
+        <button data-set="zh-Hans">简体中文</button>
+        <button data-set="zh-Hant">繁體中文</button>
+        <button data-set="ja">日本語</button>
+        <button data-set="ko">한국어</button>
+        <button data-set="it">Italiano</button>
+        <button data-set="fr">Français</button>
+        <button data-set="de">Deutsch</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="hero">
+        <h2>RecRoll — One-Tap HD Screen Recorder, FaceCam &amp; GIF Studio</h2>
+        <p>Capture gameplay, app tutorials, and live demos in one tap from the chunky arcade REC button, iOS 18+ Control Center, Lock Screen widget, or AssistiveTouch &amp; Shortcuts. Trim clips, create crisp looping GIFs, add FaceCam PiP reactions, compress videos, and extract audio — 100% locally on your iPhone.</p>
+        <div class="pills">
+          <span class="pill">ReplayKit HD 60 FPS</span>
+          <span class="pill">iOS 18+ Control Center</span>
+          <span class="pill">Dynamic Island Timer</span>
+          <span class="pill">FaceCam Reaction PiP</span>
+          <span class="pill">Video to GIF Maker</span>
+          <span class="pill">100% Offline &amp; Private</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Key Features</h3>
+        <div class="grid">
+          <div class="feat"><strong>One-Tap Recording Anywhere</strong><span>Start recording from Home, iOS 18+ Control Center quick control, long-press Screen Recording picker, Lock Screen widget, AssistiveTouch, or Siri Shortcuts.</span></div>
+          <div class="feat"><strong>Dynamic Island &amp; Live Whiteboard</strong><span>Monitor live duration on Dynamic Island and Lock Screen, pause or resume, toggle microphone audio, and sketch live callouts on the built-in whiteboard.</span></div>
+          <div class="feat"><strong>Quick Video Trimmer</strong><span>Cut intro and outro frames accurately in seconds and export clean clips without overwriting your original recordings.</span></div>
+          <div class="feat"><strong>Video to GIF Maker</strong><span>Convert gameplay highlights and UI tutorials into smooth, crisp looping GIF animations ready to save to Photos or share anywhere.</span></div>
+          <div class="feat"><strong>FaceCam Reaction PiP</strong><span>Record front-camera commentary over any saved screen recording with adjustable circular bubble corner placement.</span></div>
+          <div class="feat"><strong>Video Compressor &amp; M4A Audio</strong><span>Shrink large screen captures for fast sharing or extract clean M4A audio tracks in a single tap.</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>FAQ &amp; Support</h3>
+        <ul>
+          <li><strong>How do I start recording from Control Center?</strong> Swipe down Control Center, tap <em>+</em> → <em>Add a Control</em> → search <em>RecRoll</em> (iOS 18+), or long-press the built-in Screen Recording button and select <em>RecRoll</em>.</li>
+          <li><strong>What is included for free vs. RecRoll Pro Monthly?</strong> The free tier includes unlimited screen recording up to 1080p 30 FPS plus trimming, GIF creation, FaceCam PiP, video compression, and audio extraction (exports include the RecRoll badge watermark). RecRoll Pro Monthly removes all watermarks and unlocks 1080p 60 FPS and Native Max 60 FPS recording.</li>
+          <li><strong>How do I restore or manage my subscription?</strong> Open <em>Settings</em> inside RecRoll and tap <em>Restore Purchases</em> or <em>Manage Subscription</em>. All billing is handled securely by Apple.</li>
+          <li><strong>Where are my recordings stored?</strong> 100% locally on your iPhone inside the app sandbox and shared App Group container. Nothing is uploaded to external servers.</li>
+        </ul>
+      </section>
+      <section class="card">
+        <h3>Operator &amp; Business Information</h3>
+        <table class="kv">
+          <tr><th>App Name</th><td>RecRoll: Screen Recorder &amp; GIF</td></tr>
+          <tr><th>Supported Platforms</th><td>iOS 17.0+ (Control Center controls require iOS 18.0+)</td></tr>
+          <tr><th>Bundle Identifier</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>Developer / Operator</th><td>Jiqiang Xiang (Independent Apple Platform Developer)</td></tr>
+          <tr><th>Operating Address</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support Email</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Pricing &amp; Subscription</th><td>Free download with unlimited 1080p 30 FPS screen recording, trimming, GIF export, FaceCam PiP, compression, and audio extraction (with RecRoll watermark on exports). Optional <strong>RecRoll Pro Monthly</strong> auto-renewable subscription (<code>com.recit.screenrecorder.pro.monthly</code>) removes all watermarks and unlocks 60 FPS &amp; native max resolution recording.</td></tr>
+          <tr><th>Terms of Use</th><td><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a></td></tr>
+          <tr><th>Privacy Policy</th><td><a href="/recroll/privacy/">Read Full Privacy Policy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- SIMPLIFIED CHINESE -->
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <h2>RecRoll — 下拉即录的高清录屏、人脸画中画与 GIF 工作室</h2>
+        <p>支持通过首页复古街机 REC 按钮、iOS 18+ 控制中心快捷控件、系统录屏长按选择、锁屏小组件与辅助触控一键开启录屏。内置精准视频裁剪、视频转 GIF、FaceCam 画中画解说、视频压缩与提取 M4A 音频——全部数据 100% 保存在本机。</p>
+        <div class="pills">
+          <span class="pill">ReplayKit 60FPS 高清</span>
+          <span class="pill">iOS 18+ 控制中心一键录</span>
+          <span class="pill">灵动岛实时计时</span>
+          <span class="pill">FaceCam 人脸画中画</span>
+          <span class="pill">视频转 GIF 动图</span>
+          <span class="pill">100% 本地离线隐私</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>核心功能</h3>
+        <div class="grid">
+          <div class="feat"><strong>随时随地一键开录</strong><span>支持 iOS 18+ 控制中心下拉控件、长按系统录屏选择 RecRoll、锁屏小组件、辅助触控（小白点）与快捷指令。</span></div>
+          <div class="feat"><strong>灵动岛与实时白板标注</strong><span>灵动岛与锁屏实时显示录屏计时，支持暂停/继续、麦克风静音切换及内置白板涂鸦标注。</span></div>
+          <div class="feat"><strong>极速视频裁剪</strong><span>毫秒级修剪片头片尾，快速导出高光片段，不破坏原始录屏文件。</span></div>
+          <div class="feat"><strong>视频转 GIF 动图</strong><span>一键将游戏高光、操作演示转为清晰流畅的循环 GIF 动图，支持直接保存到相册或分享。</span></div>
+          <div class="feat"><strong>FaceCam 人脸画中画解说</strong><span>边播放录屏边录制前置人像解说，自由选择圆形气泡四角位置并自动合成。</span></div>
+          <div class="feat"><strong>视频压缩 &amp; 音频提取</strong><span>大幅压缩体积方便聊天传输，或一键提取纯净 M4A 音轨。</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h3>运营与经营信息</h3>
+        <table class="kv">
+          <tr><th>应用名称</th><td>RecRoll - 高清录屏与GIF制作</td></tr>
+          <tr><th>适用平台</th><td>iOS 17.0 及以上（控制中心快捷控件需 iOS 18.0+）</td></tr>
+          <tr><th>套装 ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>开发者 / 运营主体</th><td>项继强 (Jiqiang Xiang，独立 Apple 平台开发者)</td></tr>
+          <tr><th>经营地址</th><td>中国吉林省长春市高新技术产业开发区佳园路101号新兴宇之新公馆15栋（邮编 130012）</td></tr>
+          <tr><th>技术支持邮箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>订阅说明</th><td>免费版不限时录屏（最高 1080p 30 FPS，导出带 RecRoll 水印）并可使用全部内置视频工具；可选按月订阅 RecRoll Pro（<code>com.recit.screenrecorder.pro.monthly</code>）去除全部导出水印并解锁 60 FPS 与原画质录制。</td></tr>
+          <tr><th>隐私政策</th><td><a href="/recroll/privacy/">查看完整隐私政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- TRADITIONAL CHINESE -->
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <h2>RecRoll — 一鍵高清螢幕錄影、人臉畫中畫與 GIF 工作室</h2>
+        <p>支援透過 iOS 18+ 控制中心快捷圖示、系統錄影長按選取、鎖定畫面小工具與輔助觸控一鍵開錄，內建影片裁剪、轉 GIF 動圖、FaceCam 人臉解說與壓縮工具，所有檔案 100% 儲存在本機。</p>
+        <div class="pills">
+          <span class="pill">60FPS 高畫質錄影</span>
+          <span class="pill">iOS 18+ 控制中心</span>
+          <span class="pill">動態島即時顯示</span>
+          <span class="pill">FaceCam 畫中畫</span>
+          <span class="pill">100% 本機離線</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>營運與支援資訊</h3>
+        <table class="kv">
+          <tr><th>App 名稱</th><td>RecRoll - 高清錄影與GIF製作</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>營運者</th><td>Jiqiang Xiang（獨立開發者）</td></tr>
+          <tr><th>營運地址</th><td>Building 15, Xinxing Yuzhixin Official Residence, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>支援信箱</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>隱私權政策</th><td><a href="/recroll/privacy/">閱讀完整隱私權政策</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- JAPANESE -->
+    <div data-lang="ja">
+      <section class="hero">
+        <h2>RecRoll — ワンタップ画面録画・顔カメラ・GIF作成スタジオ</h2>
+        <p>iOS 18+ コントロールセンターや ReplayKit からワンタップで滑らかな画面録画を開始。動画トリミング、GIF変換、FaceCam ワイプ合成、動画圧縮、M4A音声抽出をすべて端末内オフラインで完結できます。</p>
+        <div class="pills">
+          <span class="pill">60FPS 高画質録画</span>
+          <span class="pill">iOS 18+ コントロールセンター</span>
+          <span class="pill">Dynamic Island タイマー</span>
+          <span class="pill">FaceCam ワイプ合成</span>
+          <span class="pill">100% オフライン保護</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>運営者・サポート情報</h3>
+        <table class="kv">
+          <tr><th>アプリ名</th><td>RecRoll - 画面録画 &amp; GIF作成</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>開発者 / 運営者</th><td>Jiqiang Xiang（個人開発者）</td></tr>
+          <tr><th>所在地</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>お問い合わせ</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>プライバシーポリシー</th><td><a href="/recroll/privacy/">プライバシーポリシーを読む</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <section class="hero">
+        <h2>RecRoll — 원탭 HD 화면 녹화, 페이스캠 &amp; GIF 스튜디오</h2>
+        <p>iOS 18+ 제어 센터나 AssistiveTouch에서 원탭으로 바로 화면 녹화를 시작하세요. 동영상 자르기, GIF 만들기, 페이스캠 리액션, 동영상 압축 및 M4A 오디오 추출까지 모두 iPhone 로컬에서 안전하게 처리됩니다.</p>
+        <div class="pills">
+          <span class="pill">60FPS 고화질 녹화</span>
+          <span class="pill">iOS 18+ 제어 센터</span>
+          <span class="pill">Dynamic Island 타이머</span>
+          <span class="pill">페이스캠 리액션 PiP</span>
+          <span class="pill">100% 로컬 프라이버시</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>운영자 및 지원 정보</h3>
+        <table class="kv">
+          <tr><th>앱 이름</th><td>RecRoll - 화면 녹화 &amp; GIF 메이커</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>개발자 / 운영자</th><td>Jiqiang Xiang (개인 개발자)</td></tr>
+          <tr><th>주소</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>지원 이메일</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>개인정보 처리방침</th><td><a href="/recroll/privacy/">개인정보 처리방침 보기</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- ITALIAN -->
+    <div data-lang="it">
+      <section class="hero">
+        <h2>RecRoll — Registratore Schermo HD 60FPS, FaceCam e GIF</h2>
+        <p>Registra schermo, gameplay e tutorial in 1 tocco dal Centro di Controllo iOS 18+ o da AssistiveTouch. Taglia clip, crea GIF animate, aggiungi reazioni FaceCam PiP e comprimi video — tutto 100% offline sul tuo iPhone.</p>
+        <div class="pills">
+          <span class="pill">HD 60 FPS</span>
+          <span class="pill">Centro di Controllo iOS 18+</span>
+          <span class="pill">FaceCam PiP</span>
+          <span class="pill">100% Offline e Privato</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Supporto e Informazioni sull'Operatore</h3>
+        <table class="kv">
+          <tr><th>Nome App</th><td>RecRoll - Registra Schermo GIF</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>Sviluppatore / Operatore</th><td>Jiqiang Xiang (Sviluppatore indipendente)</td></tr>
+          <tr><th>Indirizzo</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Email di Supporto</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Privacy</th><td><a href="/recroll/privacy/">Leggi l'Informativa sulla Privacy</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- FRENCH -->
+    <div data-lang="fr">
+      <section class="hero">
+        <h2>RecRoll — Capture d'écran HD 60 ips, FaceCam &amp; Studio GIF</h2>
+        <p>Filmez votre écran en un geste depuis le Centre de contrôle iOS 18+ ou AssistiveTouch. Découpez vos vidéos, créez des GIF fluides, ajoutez une bulle FaceCam et compressez vos clips — 100 % hors ligne sur votre iPhone.</p>
+        <div class="pills">
+          <span class="pill">HD 60 ips</span>
+          <span class="pill">Centre de contrôle iOS 18+</span>
+          <span class="pill">Réactions FaceCam PiP</span>
+          <span class="pill">100 % Hors ligne</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Support et Informations sur l'Opérateur</h3>
+        <table class="kv">
+          <tr><th>Nom de l'app</th><td>RecRoll - Capture d'écran GIF</td></tr>
+          <tr><th>Bundle ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>Développeur / Opérateur</th><td>Jiqiang Xiang (Développeur indépendant)</td></tr>
+          <tr><th>Adresse</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>E-mail de support</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Confidentialité</th><td><a href="/recroll/privacy/">Lire la politique de confidentialité</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <!-- GERMAN -->
+    <div data-lang="de">
+      <section class="hero">
+        <h2>RecRoll — HD 60FPS Bildschirmaufnahme, FaceCam &amp; GIF-Studio</h2>
+        <p>Starte Bildschirmaufnahmen mit einem Tipp direkt im iOS 18+ Kontrollzentrum oder per AssistiveTouch. Clips schneiden, GIFs erstellen, FaceCam-Reaktionen hinzufügen und Videos komprimieren — 100 % lokal auf deinem iPhone.</p>
+        <div class="pills">
+          <span class="pill">HD 60 FPS</span>
+          <span class="pill">iOS 18+ Kontrollzentrum</span>
+          <span class="pill">FaceCam PiP</span>
+          <span class="pill">100 % Offline &amp; Privat</span>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Support &amp; Anbieterinformationen</h3>
+        <table class="kv">
+          <tr><th>App-Name</th><td>RecRoll - Bildschirmaufnahme</td></tr>
+          <tr><th>Bundle-ID</th><td><code>com.recit.screenrecorder</code></td></tr>
+          <tr><th>Entwickler / Anbieter</th><td>Jiqiang Xiang (Unabhängiger Entwickler)</td></tr>
+          <tr><th>Anschrift</th><td>Building 15, 101 Jiayuan Road, High-Tech Zone, Changchun, Jilin 130012, China</td></tr>
+          <tr><th>Support-E-Mail</th><td><a href="mailto:jason.xiang@outlook.com">jason.xiang@outlook.com</a></td></tr>
+          <tr><th>Datenschutz</th><td><a href="/recroll/privacy/">Datenschutzerklärung lesen</a></td></tr>
+        </table>
+      </section>
+    </div>
+
+    <footer>© 2027 RecRoll (Jiqiang Xiang) · <a href="/recroll/privacy/">Privacy Policy</a> · <a href="/">All Apps</a></footer>
+  </div>
+
+  <script>
+    const titles = {
+      en: "RecRoll: Screen Recorder & GIF",
+      "zh-Hans": "RecRoll - 高清录屏与GIF制作",
+      "zh-Hant": "RecRoll - 高清錄影與GIF製作",
+      ja: "RecRoll - 画面録画 & GIF作成",
+      ko: "RecRoll - 화면 녹화 & GIF 메이커",
+      it: "RecRoll - Registra Schermo GIF",
+      fr: "RecRoll - Capture d'écran GIF",
+      de: "RecRoll - Bildschirmaufnahme"
+    };
+    function setLang(l) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === l));
+      document.querySelectorAll('#langBar button').forEach(b => b.classList.toggle('active', b.dataset.set === l));
+      document.getElementById('brandTitle').textContent = titles[l] || titles.en;
+      document.documentElement.lang = l;
+    }
+    document.querySelectorAll('#langBar button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+    const nav = (navigator.language || 'en').toLowerCase();
+    const initial = nav.startsWith('zh-hant') || nav.startsWith('zh-tw') || nav.startsWith('zh-hk') ? 'zh-Hant'
+      : nav.startsWith('zh') ? 'zh-Hans'
+      : nav.startsWith('ja') ? 'ja'
+      : nav.startsWith('ko') ? 'ko'
+      : nav.startsWith('it') ? 'it'
+      : nav.startsWith('fr') ? 'fr'
+      : nav.startsWith('de') ? 'de' : 'en';
+    setLang(initial);
+  </script>
+</body>
+</html>
